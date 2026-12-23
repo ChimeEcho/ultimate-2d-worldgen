@@ -3,14 +3,14 @@
     "seq": 0,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_723c115c",
+    "place": "plc_723c130f",
     "event": "a disappearance"
   },
   {
     "seq": 1,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_723908d1",
+    "place": "plc_7239071e",
     "event": "a disappearance"
   },
   {
@@ -31,14 +31,14 @@
     "seq": 4,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_777a457b",
+    "place": "plc_777a43c8",
     "event": "a miracle"
   },
   {
     "seq": 5,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_72390c37",
+    "place": "plc_72390a84",
     "event": "a miracle"
   },
   {
@@ -52,14 +52,14 @@
     "seq": 7,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_723c130f",
+    "place": "plc_777a4c47",
     "event": "a death"
   },
   {
     "seq": 8,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_69643951",
+    "place": "plc_69642d6c",
     "event": "a death"
   },
   {
@@ -87,21 +87,21 @@
     "seq": 12,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_7771d92c",
+    "place": "plc_7771dadf",
     "event": "a miracle"
   },
   {
     "seq": 13,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_6972a5b8",
+    "place": "plc_6972b19d",
     "event": "a fire"
   },
   {
     "seq": 14,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_7230991c",
+    "place": "plc_72309acf",
     "event": "a disappearance"
   },
   {
@@ -150,14 +150,14 @@
     "seq": 21,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_6b73901d",
+    "place": "plc_6b738e6a",
     "event": "a miracle"
   },
   {
     "seq": 22,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_7771ebdd",
+    "place": "plc_7791d5b5",
     "event": "a death"
   },
   {
@@ -171,7 +171,7 @@
     "seq": 24,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_6978a5d0",
+    "place": "plc_6978aae9",
     "event": "a betrayal"
   },
   {
@@ -192,7 +192,7 @@
     "seq": 27,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_776eceee",
+    "place": "plc_776ba980",
     "event": "a wedding"
   },
   {
@@ -213,35 +213,35 @@
     "seq": 30,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_72309fe8",
+    "place": "plc_7230a19b",
     "event": "a death"
   },
   {
     "seq": 31,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_776bb3b2",
+    "place": "plc_776bb565",
     "event": "a betrayal"
   },
   {
     "seq": 32,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_72390f9d",
+    "place": "plc_72390dea",
     "event": "a death"
   },
   {
     "seq": 33,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_697ae273",
+    "place": "plc_697ae426",
     "event": "a verdict"
   },
   {
     "seq": 34,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_72445696",
+    "place": "plc_72446947",
     "event": "a miracle"
   },
   {
@@ -269,21 +269,21 @@
     "seq": 38,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_6b707847",
+    "place": "plc_697ae78c",
     "event": "a wedding"
   },
   {
     "seq": 39,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_69674542",
+    "place": "plc_777a4fad",
     "event": "a wedding"
   },
   {
     "seq": 40,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_6978ae4f",
+    "place": "plc_6978ac9c",
     "event": "a fire"
   },
   {
@@ -311,7 +311,7 @@
     "seq": 44,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_777d363c",
+    "place": "plc_777d37ef",
     "event": "a wedding"
   },
   {
@@ -325,7 +325,7 @@
     "seq": 46,
     "time": 0,
     "kind": "memory.recorded",
-    "place": "plc_6b738e6a",
+    "place": "plc_723c1828",
     "event": "a death"
   },
   {
@@ -333,2841 +333,2855 @@
     "time": 0,
     "kind": "labour.dispute",
     "place": "plc_6b620514",
-    "grievance": 0.601
+    "grievance": 0.668
   },
   {
     "seq": 48,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_72309c82",
-    "grievance": 0.611
+    "place": "plc_696f9814",
+    "grievance": 0.614
   },
   {
     "seq": 49,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_6b4e3bb5",
-    "grievance": 0.665
+    "place": "plc_7230a19b",
+    "grievance": 0.633
   },
   {
     "seq": 50,
     "time": 0,
     "kind": "labour.dispute",
     "place": "plc_6b5380e3",
-    "grievance": 0.696
+    "grievance": 0.704
   },
   {
     "seq": 51,
     "time": 0,
     "kind": "labour.dispute",
     "place": "plc_32450f8c",
-    "grievance": 0.629
+    "grievance": 0.621
   },
   {
     "seq": 52,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_723c20a7",
-    "grievance": 0.67
+    "place": "plc_69675127",
+    "grievance": 0.625
   },
   {
     "seq": 53,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_69675127",
-    "grievance": 0.631
+    "place": "plc_324508c0",
+    "grievance": 0.621
   },
   {
     "seq": 54,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_6b569553",
-    "grievance": 0.668
+    "place": "plc_696746f5",
+    "grievance": 0.666
   },
   {
     "seq": 55,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_324508c0",
-    "grievance": 0.622
+    "place": "plc_778eb8c6",
+    "grievance": 0.694
   },
   {
     "seq": 56,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_72309403",
-    "grievance": 0.672
+    "place": "plc_77773624",
+    "grievance": 0.684
   },
   {
     "seq": 57,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_6b59b90e",
-    "grievance": 0.689
+    "place": "plc_6b507bbe",
+    "grievance": 0.605
   },
   {
     "seq": 58,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_778eb713",
-    "grievance": 0.618
+    "place": "plc_69674a5b",
+    "grievance": 0.694
   },
   {
     "seq": 59,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_776bae99",
-    "grievance": 0.646
+    "place": "plc_723c240d",
+    "grievance": 0.614
   },
   {
     "seq": 60,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_7232d925",
-    "grievance": 0.61
+    "place": "plc_776bb8cb",
+    "grievance": 0.631
   },
   {
     "seq": 61,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_7232d40c",
-    "grievance": 0.622
+    "place": "plc_776bae99",
+    "grievance": 0.698
   },
   {
     "seq": 62,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_6972a76b",
-    "grievance": 0.628
+    "place": "plc_7232d40c",
+    "grievance": 0.625
   },
   {
     "seq": 63,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_778eb560",
-    "grievance": 0.616
+    "place": "plc_6b5edc40",
+    "grievance": 0.648
   },
   {
     "seq": 64,
     "time": 0,
     "kind": "labour.dispute",
-    "place": "plc_776ba980",
-    "grievance": 0.705
+    "place": "plc_6b56a9b7",
+    "grievance": 0.622
   },
   {
     "seq": 65,
     "time": 0,
     "kind": "labour.dispute",
     "place": "plc_696f92fb",
-    "grievance": 0.631
+    "grievance": 0.633
   },
   {
     "seq": 66,
+    "time": 0,
+    "kind": "labour.dispute",
+    "place": "plc_6b56a804",
+    "grievance": 0.697
+  },
+  {
+    "seq": 67,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_3245113f",
     "stage": "riot"
   },
   {
-    "seq": 67,
+    "seq": 68,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_32450f8c",
     "stage": "riot"
   },
   {
-    "seq": 68,
+    "seq": 69,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_324514a5",
     "stage": "reprisal"
   },
   {
-    "seq": 69,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_324512f2",
-    "stage": "reprisal"
-  },
-  {
     "seq": 70,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_32450a73",
+    "place": "plc_324512f2",
     "stage": "riot"
   },
   {
     "seq": 71,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_324508c0",
-    "stage": "reprisal"
+    "place": "plc_32450a73",
+    "stage": "riot"
   },
   {
     "seq": 72,
+    "time": 0,
+    "kind": "violence.incident",
+    "place": "plc_324508c0",
+    "stage": "riot"
+  },
+  {
+    "seq": 73,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_32450dd9",
     "stage": "reprisal"
   },
   {
-    "seq": 73,
+    "seq": 74,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_32450c26",
     "stage": "reprisal"
   },
   {
-    "seq": 74,
+    "seq": 75,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_32451ed7",
     "stage": "reprisal"
   },
   {
-    "seq": 75,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_32451d24",
-    "stage": "riot"
-  },
-  {
     "seq": 76,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b59bc74",
+    "place": "plc_32451d24",
     "stage": "reprisal"
   },
   {
     "seq": 77,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b59be27",
+    "place": "plc_6b59bc74",
     "stage": "reprisal"
   },
   {
     "seq": 78,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b59bfda",
+    "place": "plc_6b59be27",
     "stage": "reprisal"
   },
   {
     "seq": 79,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b59c18d",
+    "place": "plc_6b59bfda",
     "stage": "reprisal"
   },
   {
     "seq": 80,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b59b5a8",
-    "stage": "riot"
+    "place": "plc_6b59c18d",
+    "stage": "reprisal"
   },
   {
     "seq": 81,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b59b75b",
+    "place": "plc_6b59b5a8",
     "stage": "riot"
   },
   {
     "seq": 82,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b59b90e",
+    "place": "plc_6b59b75b",
     "stage": "reprisal"
   },
   {
     "seq": 83,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b59bac1",
+    "place": "plc_6b59b90e",
     "stage": "reprisal"
   },
   {
     "seq": 84,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b59aedc",
+    "place": "plc_6b59bac1",
     "stage": "reprisal"
   },
   {
     "seq": 85,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b59b08f",
-    "stage": "reprisal"
+    "place": "plc_6b59aedc",
+    "stage": "riot"
   },
   {
     "seq": 86,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b61f92f",
-    "stage": "reprisal"
+    "place": "plc_6b59b08f",
+    "stage": "riot"
   },
   {
     "seq": 87,
+    "time": 0,
+    "kind": "violence.incident",
+    "place": "plc_6b61f92f",
+    "stage": "riot"
+  },
+  {
+    "seq": 88,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b61f77c",
     "stage": "reprisal"
   },
   {
-    "seq": 88,
+    "seq": 89,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b61fc95",
     "stage": "reprisal"
   },
   {
-    "seq": 89,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_6b61fae2",
-    "stage": "open conflict"
-  },
-  {
     "seq": 90,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b61f263",
-    "stage": "open conflict"
+    "place": "plc_6b61fae2",
+    "stage": "reprisal"
   },
   {
     "seq": 91,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b61f0b0",
+    "place": "plc_6b61f263",
     "stage": "reprisal"
   },
   {
     "seq": 92,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b61f5c9",
+    "place": "plc_6b61f0b0",
     "stage": "reprisal"
   },
   {
     "seq": 93,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b61f416",
-    "stage": "open conflict"
+    "place": "plc_6b61f5c9",
+    "stage": "reprisal"
   },
   {
     "seq": 94,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b6206c7",
+    "place": "plc_6b61f416",
     "stage": "reprisal"
   },
   {
     "seq": 95,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b620514",
+    "place": "plc_6b6206c7",
     "stage": "reprisal"
   },
   {
     "seq": 96,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b5edfa6",
+    "place": "plc_6b620514",
     "stage": "reprisal"
   },
   {
     "seq": 97,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b5ee159",
+    "place": "plc_6b5edfa6",
     "stage": "open conflict"
   },
   {
     "seq": 98,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b5edc40",
-    "stage": "open conflict"
+    "place": "plc_6b5ee159",
+    "stage": "reprisal"
   },
   {
     "seq": 99,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b5eddf3",
-    "stage": "reprisal"
+    "place": "plc_6b5edc40",
+    "stage": "riot"
   },
   {
     "seq": 100,
+    "time": 0,
+    "kind": "violence.incident",
+    "place": "plc_6b5eddf3",
+    "stage": "riot"
+  },
+  {
+    "seq": 101,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b5ee672",
     "stage": "reprisal"
   },
   {
-    "seq": 101,
+    "seq": 102,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b5ee825",
     "stage": "reprisal"
   },
   {
-    "seq": 102,
+    "seq": 103,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b5ee30c",
     "stage": "reprisal"
   },
   {
-    "seq": 103,
+    "seq": 104,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b5ee4bf",
     "stage": "reprisal"
   },
   {
-    "seq": 104,
+    "seq": 105,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b5eed3e",
     "stage": "reprisal"
   },
   {
-    "seq": 105,
+    "seq": 106,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b5eeef1",
     "stage": "reprisal"
   },
   {
-    "seq": 106,
+    "seq": 107,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b506fd9",
     "stage": "reprisal"
   },
   {
-    "seq": 107,
+    "seq": 108,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b506e26",
     "stage": "reprisal"
   },
   {
-    "seq": 108,
+    "seq": 109,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b506c73",
     "stage": "reprisal"
   },
   {
-    "seq": 109,
+    "seq": 110,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b506ac0",
     "stage": "reprisal"
   },
   {
-    "seq": 110,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_6b5076a5",
-    "stage": "open conflict"
-  },
-  {
     "seq": 111,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b5074f2",
-    "stage": "riot"
+    "place": "plc_6b5076a5",
+    "stage": "reprisal"
   },
   {
     "seq": 112,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b50733f",
+    "place": "plc_6b5074f2",
     "stage": "reprisal"
   },
   {
     "seq": 113,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b50718c",
+    "place": "plc_6b50733f",
     "stage": "reprisal"
   },
   {
     "seq": 114,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b507d71",
+    "place": "plc_6b50718c",
     "stage": "reprisal"
   },
   {
     "seq": 115,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b507bbe",
+    "place": "plc_6b507d71",
     "stage": "reprisal"
   },
   {
     "seq": 116,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b4e2fd0",
+    "place": "plc_6b507bbe",
     "stage": "reprisal"
   },
   {
     "seq": 117,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b4e3183",
+    "place": "plc_6b4e2fd0",
     "stage": "reprisal"
   },
   {
     "seq": 118,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b4e3336",
-    "stage": "reprisal"
+    "place": "plc_6b4e3183",
+    "stage": "open conflict"
   },
   {
     "seq": 119,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b4e34e9",
+    "place": "plc_6b4e3336",
     "stage": "reprisal"
   },
   {
     "seq": 120,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b4e369c",
+    "place": "plc_6b4e34e9",
     "stage": "reprisal"
   },
   {
     "seq": 121,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b4e384f",
+    "place": "plc_6b4e369c",
     "stage": "reprisal"
   },
   {
     "seq": 122,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b4e3a02",
+    "place": "plc_6b4e384f",
     "stage": "reprisal"
   },
   {
     "seq": 123,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b4e3bb5",
+    "place": "plc_6b4e3a02",
     "stage": "reprisal"
   },
   {
     "seq": 124,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b4e3d68",
+    "place": "plc_6b4e3bb5",
     "stage": "reprisal"
   },
   {
     "seq": 125,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b4e3f1b",
+    "place": "plc_6b4e3d68",
     "stage": "reprisal"
   },
   {
     "seq": 126,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b56a2eb",
-    "stage": "riot"
+    "place": "plc_6b4e3f1b",
+    "stage": "reprisal"
   },
   {
     "seq": 127,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b56a138",
+    "place": "plc_6b56a2eb",
     "stage": "open conflict"
   },
   {
     "seq": 128,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b56a651",
-    "stage": "open conflict"
+    "place": "plc_6b56a138",
+    "stage": "riot"
   },
   {
     "seq": 129,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b56a49e",
+    "place": "plc_6b56a651",
     "stage": "reprisal"
   },
   {
     "seq": 130,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b56a9b7",
+    "place": "plc_6b56a49e",
     "stage": "reprisal"
   },
   {
     "seq": 131,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b56a804",
+    "place": "plc_6b56a9b7",
     "stage": "reprisal"
   },
   {
     "seq": 132,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b56ad1d",
+    "place": "plc_6b56a804",
     "stage": "reprisal"
   },
   {
     "seq": 133,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b56ab6a",
+    "place": "plc_6b56ad1d",
     "stage": "open conflict"
   },
   {
     "seq": 134,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b569553",
-    "stage": "riot"
+    "place": "plc_6b56ab6a",
+    "stage": "reprisal"
   },
   {
     "seq": 135,
+    "time": 0,
+    "kind": "violence.incident",
+    "place": "plc_6b569553",
+    "stage": "reprisal"
+  },
+  {
+    "seq": 136,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b5693a0",
     "stage": "open conflict"
   },
   {
-    "seq": 136,
+    "seq": 137,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b538962",
     "stage": "reprisal"
   },
   {
-    "seq": 137,
+    "seq": 138,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b538b15",
-    "stage": "reprisal"
+    "stage": "riot"
   },
   {
-    "seq": 138,
+    "seq": 139,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6b5385fc",
     "stage": "reprisal"
   },
   {
-    "seq": 139,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_6b5387af",
-    "stage": "open conflict"
-  },
-  {
     "seq": 140,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b538296",
-    "stage": "riot"
+    "place": "plc_6b5387af",
+    "stage": "reprisal"
   },
   {
     "seq": 141,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b538449",
+    "place": "plc_6b538296",
     "stage": "reprisal"
   },
   {
     "seq": 142,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b537f30",
+    "place": "plc_6b538449",
     "stage": "reprisal"
   },
   {
     "seq": 143,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b5380e3",
-    "stage": "reprisal"
+    "place": "plc_6b537f30",
+    "stage": "riot"
   },
   {
     "seq": 144,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b5396fa",
+    "place": "plc_6b5380e3",
     "stage": "reprisal"
   },
   {
     "seq": 145,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b5398ad",
+    "place": "plc_6b5396fa",
     "stage": "reprisal"
   },
   {
     "seq": 146,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b738285",
-    "stage": "open conflict"
+    "place": "plc_6b5398ad",
+    "stage": "reprisal"
   },
   {
     "seq": 147,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b7380d2",
+    "place": "plc_6b738285",
     "stage": "reprisal"
   },
   {
     "seq": 148,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b737f1f",
+    "place": "plc_6b7380d2",
     "stage": "open conflict"
   },
   {
     "seq": 149,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b737d6c",
+    "place": "plc_6b737f1f",
     "stage": "reprisal"
   },
   {
     "seq": 150,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b737bb9",
+    "place": "plc_6b737d6c",
     "stage": "reprisal"
   },
   {
     "seq": 151,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b737a06",
+    "place": "plc_6b737bb9",
     "stage": "reprisal"
   },
   {
     "seq": 152,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b737853",
+    "place": "plc_6b737a06",
     "stage": "reprisal"
   },
   {
     "seq": 153,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b7376a0",
+    "place": "plc_6b737853",
     "stage": "reprisal"
   },
   {
     "seq": 154,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b73901d",
+    "place": "plc_6b7376a0",
     "stage": "reprisal"
   },
   {
     "seq": 155,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b738e6a",
+    "place": "plc_6b73901d",
     "stage": "reprisal"
   },
   {
     "seq": 156,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b7068fc",
+    "place": "plc_6b738e6a",
     "stage": "reprisal"
   },
   {
     "seq": 157,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b706aaf",
+    "place": "plc_6b7068fc",
     "stage": "reprisal"
   },
   {
     "seq": 158,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b706c62",
+    "place": "plc_6b706aaf",
     "stage": "reprisal"
   },
   {
     "seq": 159,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b706e15",
+    "place": "plc_6b706c62",
     "stage": "reprisal"
   },
   {
     "seq": 160,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b706230",
+    "place": "plc_6b706e15",
     "stage": "reprisal"
   },
   {
     "seq": 161,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b7063e3",
+    "place": "plc_6b706230",
     "stage": "reprisal"
   },
   {
     "seq": 162,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b706596",
+    "place": "plc_6b7063e3",
     "stage": "reprisal"
   },
   {
     "seq": 163,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b706749",
+    "place": "plc_6b706596",
     "stage": "reprisal"
   },
   {
     "seq": 164,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b707694",
+    "place": "plc_6b706749",
     "stage": "reprisal"
   },
   {
     "seq": 165,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6b707847",
+    "place": "plc_6b707694",
     "stage": "reprisal"
   },
   {
     "seq": 166,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697ae78c",
+    "place": "plc_6b707847",
     "stage": "reprisal"
   },
   {
     "seq": 167,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697ae93f",
-    "stage": "reprisal"
+    "place": "plc_697ae78c",
+    "stage": "open conflict"
   },
   {
     "seq": 168,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697aeaf2",
+    "place": "plc_697ae93f",
     "stage": "reprisal"
   },
   {
     "seq": 169,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697aeca5",
+    "place": "plc_697aeaf2",
     "stage": "reprisal"
   },
   {
     "seq": 170,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697ae0c0",
+    "place": "plc_697aeca5",
     "stage": "reprisal"
   },
   {
     "seq": 171,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697ae273",
+    "place": "plc_697ae0c0",
     "stage": "reprisal"
   },
   {
     "seq": 172,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697ae426",
+    "place": "plc_697ae273",
     "stage": "reprisal"
   },
   {
     "seq": 173,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697ae5d9",
+    "place": "plc_697ae426",
     "stage": "reprisal"
   },
   {
     "seq": 174,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697af524",
+    "place": "plc_697ae5d9",
     "stage": "reprisal"
   },
   {
     "seq": 175,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697af6d7",
-    "stage": "open conflict"
+    "place": "plc_697af524",
+    "stage": "reprisal"
   },
   {
     "seq": 176,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697e0115",
+    "place": "plc_697af6d7",
     "stage": "reprisal"
   },
   {
     "seq": 177,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697dff62",
-    "stage": "reprisal"
+    "place": "plc_697e0115",
+    "stage": "open conflict"
   },
   {
     "seq": 178,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697dfdaf",
+    "place": "plc_697dff62",
     "stage": "open conflict"
   },
   {
     "seq": 179,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697dfbfc",
+    "place": "plc_697dfdaf",
     "stage": "open conflict"
   },
   {
     "seq": 180,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697dfa49",
-    "stage": "open conflict"
+    "place": "plc_697dfbfc",
+    "stage": "reprisal"
   },
   {
     "seq": 181,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697df896",
+    "place": "plc_697dfa49",
     "stage": "open conflict"
   },
   {
     "seq": 182,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697df6e3",
-    "stage": "reprisal"
+    "place": "plc_697df896",
+    "stage": "riot"
   },
   {
     "seq": 183,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697df530",
-    "stage": "reprisal"
+    "place": "plc_697df6e3",
+    "stage": "open conflict"
   },
   {
     "seq": 184,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697e0ead",
+    "place": "plc_697df530",
     "stage": "open conflict"
   },
   {
     "seq": 185,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_697e0cfa",
+    "place": "plc_697e0ead",
     "stage": "reprisal"
   },
   {
     "seq": 186,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69811a9e",
-    "stage": "reprisal"
+    "place": "plc_697e0cfa",
+    "stage": "open conflict"
   },
   {
     "seq": 187,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69811c51",
-    "stage": "open conflict"
+    "place": "plc_69811a9e",
+    "stage": "reprisal"
   },
   {
     "seq": 188,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69811738",
-    "stage": "open conflict"
+    "place": "plc_69811c51",
+    "stage": "reprisal"
   },
   {
     "seq": 189,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_698118eb",
+    "place": "plc_69811738",
     "stage": "reprisal"
   },
   {
     "seq": 190,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6981216a",
-    "stage": "open conflict"
+    "place": "plc_698118eb",
+    "stage": "reprisal"
   },
   {
     "seq": 191,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6981231d",
+    "place": "plc_6981216a",
     "stage": "reprisal"
   },
   {
     "seq": 192,
     "time": 0,
     "kind": "violence.incident",
+    "place": "plc_6981231d",
+    "stage": "reprisal"
+  },
+  {
+    "seq": 193,
+    "time": 0,
+    "kind": "violence.incident",
     "place": "plc_69811e04",
     "stage": "open conflict"
   },
   {
-    "seq": 193,
+    "seq": 194,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_69811fb7",
     "stage": "reprisal"
   },
   {
-    "seq": 194,
+    "seq": 195,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_69810d06",
     "stage": "reprisal"
   },
   {
-    "seq": 195,
+    "seq": 196,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_69810eb9",
     "stage": "reprisal"
   },
   {
-    "seq": 196,
+    "seq": 197,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_69843427",
-    "stage": "reprisal"
+    "stage": "open conflict"
   },
   {
-    "seq": 197,
+    "seq": 198,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_69843274",
     "stage": "reprisal"
   },
   {
-    "seq": 198,
+    "seq": 199,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6984378d",
-    "stage": "reprisal"
+    "stage": "open conflict"
   },
   {
-    "seq": 199,
+    "seq": 200,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_698435da",
     "stage": "reprisal"
   },
   {
-    "seq": 200,
+    "seq": 201,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_69842d5b",
     "stage": "open conflict"
   },
   {
-    "seq": 201,
+    "seq": 202,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_69842ba8",
     "stage": "reprisal"
   },
   {
-    "seq": 202,
+    "seq": 203,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_698430c1",
     "stage": "reprisal"
   },
   {
-    "seq": 203,
+    "seq": 204,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_69842f0e",
     "stage": "open conflict"
   },
   {
-    "seq": 204,
+    "seq": 205,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_6984268f",
     "stage": "reprisal"
   },
   {
-    "seq": 205,
+    "seq": 206,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_698424dc",
     "stage": "reprisal"
   },
   {
-    "seq": 206,
+    "seq": 207,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_696f9148",
     "stage": "reprisal"
   },
   {
-    "seq": 207,
+    "seq": 208,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_696f92fb",
     "stage": "reprisal"
   },
   {
-    "seq": 208,
+    "seq": 209,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_696f94ae",
     "stage": "reprisal"
   },
   {
-    "seq": 209,
+    "seq": 210,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_696f9661",
     "stage": "reprisal"
   },
   {
-    "seq": 210,
+    "seq": 211,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_696f9814",
     "stage": "reprisal"
   },
   {
-    "seq": 211,
+    "seq": 212,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_696f99c7",
-    "stage": "reprisal"
+    "stage": "open conflict"
   },
   {
-    "seq": 212,
+    "seq": 213,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_696f9b7a",
     "stage": "reprisal"
   },
   {
-    "seq": 213,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_696f9d2d",
-    "stage": "open conflict"
-  },
-  {
     "seq": 214,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_696f83b0",
+    "place": "plc_696f9d2d",
     "stage": "reprisal"
   },
   {
     "seq": 215,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_696f8563",
+    "place": "plc_696f83b0",
     "stage": "reprisal"
   },
   {
     "seq": 216,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6972aad1",
+    "place": "plc_696f8563",
     "stage": "reprisal"
   },
   {
     "seq": 217,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6972a91e",
-    "stage": "open conflict"
+    "place": "plc_6972aad1",
+    "stage": "reprisal"
   },
   {
     "seq": 218,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6972a76b",
+    "place": "plc_6972a91e",
     "stage": "reprisal"
   },
   {
     "seq": 219,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6972a5b8",
-    "stage": "reprisal"
+    "place": "plc_6972a76b",
+    "stage": "open conflict"
   },
   {
     "seq": 220,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6972b19d",
-    "stage": "open conflict"
+    "place": "plc_6972a5b8",
+    "stage": "reprisal"
   },
   {
     "seq": 221,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6972afea",
+    "place": "plc_6972b19d",
     "stage": "reprisal"
   },
   {
     "seq": 222,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6972ae37",
-    "stage": "open conflict"
+    "place": "plc_6972afea",
+    "stage": "reprisal"
   },
   {
     "seq": 223,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6972ac84",
-    "stage": "open conflict"
+    "place": "plc_6972ae37",
+    "stage": "reprisal"
   },
   {
     "seq": 224,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69729d39",
+    "place": "plc_6972ac84",
     "stage": "reprisal"
   },
   {
     "seq": 225,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69729b86",
+    "place": "plc_69729d39",
     "stage": "open conflict"
   },
   {
     "seq": 226,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6975c45a",
-    "stage": "open conflict"
+    "place": "plc_69729b86",
+    "stage": "riot"
   },
   {
     "seq": 227,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6975c60d",
-    "stage": "open conflict"
+    "place": "plc_6975c45a",
+    "stage": "reprisal"
   },
   {
     "seq": 228,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6975c0f4",
-    "stage": "riot"
+    "place": "plc_6975c60d",
+    "stage": "reprisal"
   },
   {
     "seq": 229,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6975c2a7",
+    "place": "plc_6975c0f4",
     "stage": "reprisal"
   },
   {
     "seq": 230,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6975bd8e",
-    "stage": "open conflict"
+    "place": "plc_6975c2a7",
+    "stage": "reprisal"
   },
   {
     "seq": 231,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6975bf41",
+    "place": "plc_6975bd8e",
     "stage": "reprisal"
   },
   {
     "seq": 232,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6975ba28",
+    "place": "plc_6975bf41",
     "stage": "reprisal"
   },
   {
     "seq": 233,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6975bbdb",
-    "stage": "reprisal"
+    "place": "plc_6975ba28",
+    "stage": "open conflict"
   },
   {
     "seq": 234,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6975b6c2",
+    "place": "plc_6975bbdb",
     "stage": "reprisal"
   },
   {
     "seq": 235,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6975b875",
+    "place": "plc_6975b6c2",
     "stage": "reprisal"
   },
   {
     "seq": 236,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6978a783",
-    "stage": "open conflict"
+    "place": "plc_6975b875",
+    "stage": "reprisal"
   },
   {
     "seq": 237,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6978a5d0",
+    "place": "plc_6978a783",
     "stage": "open conflict"
   },
   {
     "seq": 238,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6978aae9",
-    "stage": "reprisal"
+    "place": "plc_6978a5d0",
+    "stage": "open conflict"
   },
   {
     "seq": 239,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6978a936",
+    "place": "plc_6978aae9",
     "stage": "open conflict"
   },
   {
     "seq": 240,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6978ae4f",
-    "stage": "reprisal"
+    "place": "plc_6978a936",
+    "stage": "open conflict"
   },
   {
     "seq": 241,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6978ac9c",
-    "stage": "reprisal"
+    "place": "plc_6978ae4f",
+    "stage": "open conflict"
   },
   {
     "seq": 242,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6978b1b5",
+    "place": "plc_6978ac9c",
     "stage": "open conflict"
   },
   {
     "seq": 243,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6978b002",
+    "place": "plc_6978b1b5",
     "stage": "open conflict"
   },
   {
     "seq": 244,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6978b51b",
+    "place": "plc_6978b002",
     "stage": "open conflict"
   },
   {
     "seq": 245,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6978b368",
+    "place": "plc_6978b51b",
     "stage": "open conflict"
   },
   {
     "seq": 246,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69643b04",
+    "place": "plc_6978b368",
     "stage": "open conflict"
   },
   {
     "seq": 247,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69643cb7",
-    "stage": "reprisal"
+    "place": "plc_69643b04",
+    "stage": "open conflict"
   },
   {
     "seq": 248,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69643e6a",
+    "place": "plc_69643cb7",
     "stage": "reprisal"
   },
   {
     "seq": 249,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6964401d",
-    "stage": "open conflict"
+    "place": "plc_69643e6a",
+    "stage": "reprisal"
   },
   {
     "seq": 250,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69643438",
+    "place": "plc_6964401d",
     "stage": "reprisal"
   },
   {
     "seq": 251,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_696435eb",
+    "place": "plc_69643438",
     "stage": "reprisal"
   },
   {
     "seq": 252,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6964379e",
-    "stage": "reprisal"
+    "place": "plc_696435eb",
+    "stage": "open conflict"
   },
   {
     "seq": 253,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69643951",
-    "stage": "open conflict"
+    "place": "plc_6964379e",
+    "stage": "reprisal"
   },
   {
     "seq": 254,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69642d6c",
+    "place": "plc_69643951",
     "stage": "reprisal"
   },
   {
     "seq": 255,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69642f1f",
-    "stage": "open conflict"
+    "place": "plc_69642d6c",
+    "stage": "reprisal"
   },
   {
     "seq": 256,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_6967548d",
+    "place": "plc_69642f1f",
     "stage": "open conflict"
   },
   {
     "seq": 257,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_696752da",
+    "place": "plc_6967548d",
     "stage": "reprisal"
   },
   {
     "seq": 258,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69675127",
+    "place": "plc_696752da",
     "stage": "reprisal"
   },
   {
     "seq": 259,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69674f74",
-    "stage": "open conflict"
+    "place": "plc_69675127",
+    "stage": "reprisal"
   },
   {
     "seq": 260,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69674dc1",
-    "stage": "open conflict"
+    "place": "plc_69674f74",
+    "stage": "reprisal"
   },
   {
     "seq": 261,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69674c0e",
+    "place": "plc_69674dc1",
     "stage": "reprisal"
   },
   {
     "seq": 262,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69674a5b",
-    "stage": "reprisal"
+    "place": "plc_69674c0e",
+    "stage": "riot"
   },
   {
     "seq": 263,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_696748a8",
+    "place": "plc_69674a5b",
     "stage": "reprisal"
   },
   {
     "seq": 264,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_696746f5",
+    "place": "plc_696748a8",
     "stage": "reprisal"
   },
   {
     "seq": 265,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_69674542",
+    "place": "plc_696746f5",
     "stage": "reprisal"
   },
   {
     "seq": 266,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777a4fad",
+    "place": "plc_69674542",
     "stage": "open conflict"
   },
   {
     "seq": 267,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777a4dfa",
-    "stage": "open conflict"
+    "place": "plc_777a4fad",
+    "stage": "reprisal"
   },
   {
     "seq": 268,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777a4c47",
+    "place": "plc_777a4dfa",
     "stage": "open conflict"
   },
   {
     "seq": 269,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777a4a94",
+    "place": "plc_777a4c47",
     "stage": "reprisal"
   },
   {
     "seq": 270,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777a48e1",
-    "stage": "open conflict"
+    "place": "plc_777a4a94",
+    "stage": "reprisal"
   },
   {
     "seq": 271,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777a472e",
-    "stage": "open conflict"
+    "place": "plc_777a48e1",
+    "stage": "reprisal"
   },
   {
     "seq": 272,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777a457b",
+    "place": "plc_777a472e",
     "stage": "reprisal"
   },
   {
     "seq": 273,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777a43c8",
+    "place": "plc_777a457b",
     "stage": "reprisal"
   },
   {
     "seq": 274,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777a4215",
-    "stage": "reprisal"
+    "place": "plc_777a43c8",
+    "stage": "open conflict"
   },
   {
     "seq": 275,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777a4062",
+    "place": "plc_777a4215",
     "stage": "open conflict"
   },
   {
     "seq": 276,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77773624",
-    "stage": "open conflict"
+    "place": "plc_777a4062",
+    "stage": "riot"
   },
   {
     "seq": 277,
+    "time": 0,
+    "kind": "violence.incident",
+    "place": "plc_77773624",
+    "stage": "reprisal"
+  },
+  {
+    "seq": 278,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_777737d7",
     "stage": "open conflict"
   },
   {
-    "seq": 278,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_7777398a",
-    "stage": "open conflict"
-  },
-  {
     "seq": 279,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77773b3d",
+    "place": "plc_7777398a",
     "stage": "reprisal"
   },
   {
     "seq": 280,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77772f58",
+    "place": "plc_77773b3d",
     "stage": "open conflict"
   },
   {
     "seq": 281,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7777310b",
+    "place": "plc_77772f58",
     "stage": "open conflict"
   },
   {
     "seq": 282,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777732be",
+    "place": "plc_7777310b",
     "stage": "open conflict"
   },
   {
     "seq": 283,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77773471",
+    "place": "plc_777732be",
     "stage": "reprisal"
   },
   {
     "seq": 284,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7777288c",
+    "place": "plc_77773471",
     "stage": "reprisal"
   },
   {
     "seq": 285,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77772a3f",
+    "place": "plc_7777288c",
     "stage": "reprisal"
   },
   {
     "seq": 286,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77804c5f",
-    "stage": "reprisal"
+    "place": "plc_77772a3f",
+    "stage": "open conflict"
   },
   {
     "seq": 287,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77804aac",
+    "place": "plc_77804c5f",
     "stage": "open conflict"
   },
   {
     "seq": 288,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77804fc5",
-    "stage": "open conflict"
+    "place": "plc_77804aac",
+    "stage": "reprisal"
   },
   {
     "seq": 289,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77804e12",
+    "place": "plc_77804fc5",
     "stage": "reprisal"
   },
   {
     "seq": 290,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77804593",
+    "place": "plc_77804e12",
     "stage": "reprisal"
   },
   {
     "seq": 291,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778043e0",
-    "stage": "reprisal"
+    "place": "plc_77804593",
+    "stage": "open conflict"
   },
   {
     "seq": 292,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778048f9",
+    "place": "plc_778043e0",
     "stage": "open conflict"
   },
   {
     "seq": 293,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77804746",
-    "stage": "reprisal"
+    "place": "plc_778048f9",
+    "stage": "open conflict"
   },
   {
     "seq": 294,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778059f7",
+    "place": "plc_77804746",
     "stage": "reprisal"
   },
   {
     "seq": 295,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_77805844",
-    "stage": "reprisal"
+    "place": "plc_778059f7",
+    "stage": "open conflict"
   },
   {
     "seq": 296,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777d32d6",
-    "stage": "reprisal"
+    "place": "plc_77805844",
+    "stage": "open conflict"
   },
   {
     "seq": 297,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777d3489",
+    "place": "plc_777d32d6",
     "stage": "open conflict"
   },
   {
     "seq": 298,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777d2f70",
-    "stage": "reprisal"
+    "place": "plc_777d3489",
+    "stage": "open conflict"
   },
   {
     "seq": 299,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777d3123",
-    "stage": "reprisal"
+    "place": "plc_777d2f70",
+    "stage": "open conflict"
   },
   {
     "seq": 300,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777d39a2",
-    "stage": "reprisal"
+    "place": "plc_777d3123",
+    "stage": "open conflict"
   },
   {
     "seq": 301,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777d3b55",
+    "place": "plc_777d39a2",
     "stage": "open conflict"
   },
   {
     "seq": 302,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777d363c",
-    "stage": "open conflict"
+    "place": "plc_777d3b55",
+    "stage": "reprisal"
   },
   {
     "seq": 303,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777d37ef",
+    "place": "plc_777d363c",
     "stage": "reprisal"
   },
   {
     "seq": 304,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777d406e",
-    "stage": "reprisal"
+    "place": "plc_777d37ef",
+    "stage": "open conflict"
   },
   {
     "seq": 305,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_777d4221",
-    "stage": "reprisal"
+    "place": "plc_777d406e",
+    "stage": "open conflict"
   },
   {
     "seq": 306,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776ec309",
+    "place": "plc_777d4221",
     "stage": "open conflict"
   },
   {
     "seq": 307,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776ec156",
+    "place": "plc_776ec309",
     "stage": "open conflict"
   },
   {
     "seq": 308,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776ebfa3",
-    "stage": "open conflict"
+    "place": "plc_776ec156",
+    "stage": "reprisal"
   },
   {
     "seq": 309,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776ebdf0",
+    "place": "plc_776ebfa3",
     "stage": "open conflict"
   },
   {
     "seq": 310,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776ec9d5",
-    "stage": "open conflict"
+    "place": "plc_776ebdf0",
+    "stage": "reprisal"
   },
   {
     "seq": 311,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776ec822",
+    "place": "plc_776ec9d5",
     "stage": "open conflict"
   },
   {
     "seq": 312,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776ec66f",
+    "place": "plc_776ec822",
     "stage": "open conflict"
   },
   {
     "seq": 313,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776ec4bc",
-    "stage": "reprisal"
+    "place": "plc_776ec66f",
+    "stage": "open conflict"
   },
   {
     "seq": 314,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776ed0a1",
+    "place": "plc_776ec4bc",
     "stage": "open conflict"
   },
   {
     "seq": 315,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776eceee",
+    "place": "plc_776ed0a1",
     "stage": "open conflict"
   },
   {
     "seq": 316,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776ba980",
-    "stage": "reprisal"
+    "place": "plc_776eceee",
+    "stage": "open conflict"
   },
   {
     "seq": 317,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776bab33",
+    "place": "plc_776ba980",
     "stage": "reprisal"
   },
   {
     "seq": 318,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776bace6",
+    "place": "plc_776bab33",
     "stage": "open conflict"
   },
   {
     "seq": 319,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776bae99",
+    "place": "plc_776bace6",
     "stage": "reprisal"
   },
   {
     "seq": 320,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776bb04c",
-    "stage": "open conflict"
+    "place": "plc_776bae99",
+    "stage": "reprisal"
   },
   {
     "seq": 321,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776bb1ff",
+    "place": "plc_776bb04c",
     "stage": "reprisal"
   },
   {
     "seq": 322,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_776bb3b2",
+    "place": "plc_776bb1ff",
     "stage": "reprisal"
   },
   {
     "seq": 323,
     "time": 0,
     "kind": "violence.incident",
+    "place": "plc_776bb3b2",
+    "stage": "open conflict"
+  },
+  {
+    "seq": 324,
+    "time": 0,
+    "kind": "violence.incident",
     "place": "plc_776bb565",
     "stage": "reprisal"
   },
   {
-    "seq": 324,
+    "seq": 325,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_776bb718",
     "stage": "open conflict"
   },
   {
-    "seq": 325,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_776bb8cb",
-    "stage": "open conflict"
-  },
-  {
     "seq": 326,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7774f61b",
+    "place": "plc_776bb8cb",
     "stage": "reprisal"
   },
   {
     "seq": 327,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7774f468",
+    "place": "plc_7774f61b",
     "stage": "reprisal"
   },
   {
     "seq": 328,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7774f981",
-    "stage": "reprisal"
+    "place": "plc_7774f468",
+    "stage": "open conflict"
   },
   {
     "seq": 329,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7774f7ce",
-    "stage": "reprisal"
+    "place": "plc_7774f981",
+    "stage": "open conflict"
   },
   {
     "seq": 330,
+    "time": 0,
+    "kind": "violence.incident",
+    "place": "plc_7774f7ce",
+    "stage": "open conflict"
+  },
+  {
+    "seq": 331,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7774fce7",
     "stage": "reprisal"
   },
   {
-    "seq": 331,
+    "seq": 332,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7774fb34",
     "stage": "reprisal"
   },
   {
-    "seq": 332,
+    "seq": 333,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7775004d",
     "stage": "open conflict"
   },
   {
-    "seq": 333,
+    "seq": 334,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7774fe9a",
     "stage": "open conflict"
   },
   {
-    "seq": 334,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_7774e883",
-    "stage": "reprisal"
-  },
-  {
     "seq": 335,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7774e6d0",
-    "stage": "reprisal"
+    "place": "plc_7774e883",
+    "stage": "open conflict"
   },
   {
     "seq": 336,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7771dc92",
+    "place": "plc_7774e6d0",
     "stage": "open conflict"
   },
   {
     "seq": 337,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7771de45",
+    "place": "plc_7771dc92",
     "stage": "open conflict"
   },
   {
     "seq": 338,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7771d92c",
-    "stage": "open conflict"
+    "place": "plc_7771de45",
+    "stage": "reprisal"
   },
   {
     "seq": 339,
+    "time": 0,
+    "kind": "violence.incident",
+    "place": "plc_7771d92c",
+    "stage": "reprisal"
+  },
+  {
+    "seq": 340,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7771dadf",
     "stage": "open conflict"
   },
   {
-    "seq": 340,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_7771d5c6",
-    "stage": "reprisal"
-  },
-  {
     "seq": 341,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7771d779",
+    "place": "plc_7771d5c6",
     "stage": "open conflict"
   },
   {
     "seq": 342,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7771d260",
+    "place": "plc_7771d779",
     "stage": "reprisal"
   },
   {
     "seq": 343,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7771d413",
+    "place": "plc_7771d260",
     "stage": "open conflict"
   },
   {
     "seq": 344,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7771ea2a",
+    "place": "plc_7771d413",
     "stage": "reprisal"
   },
   {
     "seq": 345,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7771ebdd",
-    "stage": "reprisal"
+    "place": "plc_7771ea2a",
+    "stage": "open conflict"
   },
   {
     "seq": 346,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7791d5b5",
-    "stage": "open conflict"
+    "place": "plc_7771ebdd",
+    "stage": "reprisal"
   },
   {
     "seq": 347,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7791d402",
+    "place": "plc_7791d5b5",
     "stage": "reprisal"
   },
   {
     "seq": 348,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7791d24f",
+    "place": "plc_7791d402",
     "stage": "open conflict"
   },
   {
     "seq": 349,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7791d09c",
-    "stage": "open conflict"
+    "place": "plc_7791d24f",
+    "stage": "reprisal"
   },
   {
     "seq": 350,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7791cee9",
-    "stage": "reprisal"
+    "place": "plc_7791d09c",
+    "stage": "open conflict"
   },
   {
     "seq": 351,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7791cd36",
+    "place": "plc_7791cee9",
     "stage": "open conflict"
   },
   {
     "seq": 352,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7791cb83",
-    "stage": "reprisal"
+    "place": "plc_7791cd36",
+    "stage": "riot"
   },
   {
     "seq": 353,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7791c9d0",
-    "stage": "reprisal"
+    "place": "plc_7791cb83",
+    "stage": "open conflict"
   },
   {
     "seq": 354,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7791e34d",
+    "place": "plc_7791c9d0",
     "stage": "open conflict"
   },
   {
     "seq": 355,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7791e19a",
+    "place": "plc_7791e34d",
     "stage": "open conflict"
   },
   {
     "seq": 356,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778ebc2c",
-    "stage": "reprisal"
+    "place": "plc_7791e19a",
+    "stage": "open conflict"
   },
   {
     "seq": 357,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778ebddf",
-    "stage": "open conflict"
+    "place": "plc_778ebc2c",
+    "stage": "reprisal"
   },
   {
     "seq": 358,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778ebf92",
-    "stage": "open conflict"
+    "place": "plc_778ebddf",
+    "stage": "reprisal"
   },
   {
     "seq": 359,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778ec145",
+    "place": "plc_778ebf92",
     "stage": "reprisal"
   },
   {
     "seq": 360,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778eb560",
+    "place": "plc_778ec145",
     "stage": "reprisal"
   },
   {
     "seq": 361,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778eb713",
-    "stage": "riot"
+    "place": "plc_778eb560",
+    "stage": "reprisal"
   },
   {
     "seq": 362,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778eb8c6",
-    "stage": "open conflict"
+    "place": "plc_778eb713",
+    "stage": "reprisal"
   },
   {
     "seq": 363,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778eba79",
-    "stage": "open conflict"
+    "place": "plc_778eb8c6",
+    "stage": "reprisal"
   },
   {
     "seq": 364,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778ec9c4",
-    "stage": "reprisal"
+    "place": "plc_778eba79",
+    "stage": "riot"
   },
   {
     "seq": 365,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_778ecb77",
+    "place": "plc_778ec9c4",
     "stage": "open conflict"
   },
   {
     "seq": 366,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7235ebe2",
+    "place": "plc_778ecb77",
     "stage": "open conflict"
   },
   {
     "seq": 367,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7235ed95",
-    "stage": "reprisal"
+    "place": "plc_7235ebe2",
+    "stage": "open conflict"
   },
   {
     "seq": 368,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7235e87c",
+    "place": "plc_7235ed95",
     "stage": "reprisal"
   },
   {
     "seq": 369,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7235ea2f",
-    "stage": "reprisal"
+    "place": "plc_7235e87c",
+    "stage": "open conflict"
   },
   {
     "seq": 370,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7235e516",
+    "place": "plc_7235ea2f",
     "stage": "open conflict"
   },
   {
     "seq": 371,
     "time": 0,
     "kind": "violence.incident",
+    "place": "plc_7235e516",
+    "stage": "open conflict"
+  },
+  {
+    "seq": 372,
+    "time": 0,
+    "kind": "violence.incident",
     "place": "plc_7235e6c9",
     "stage": "reprisal"
   },
   {
-    "seq": 372,
+    "seq": 373,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7235e1b0",
     "stage": "open conflict"
   },
   {
-    "seq": 373,
+    "seq": 374,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7235e363",
     "stage": "open conflict"
   },
   {
-    "seq": 374,
+    "seq": 375,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7235f97a",
     "stage": "reprisal"
   },
   {
-    "seq": 375,
+    "seq": 376,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7235fb2d",
     "stage": "reprisal"
   },
   {
-    "seq": 376,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_7239056b",
-    "stage": "reprisal"
-  },
-  {
     "seq": 377,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_723903b8",
+    "place": "plc_7239056b",
     "stage": "open conflict"
   },
   {
     "seq": 378,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_723908d1",
+    "place": "plc_723903b8",
     "stage": "reprisal"
   },
   {
     "seq": 379,
     "time": 0,
     "kind": "violence.incident",
+    "place": "plc_723908d1",
+    "stage": "reprisal"
+  },
+  {
+    "seq": 380,
+    "time": 0,
+    "kind": "violence.incident",
     "place": "plc_7239071e",
     "stage": "open conflict"
   },
   {
-    "seq": 380,
+    "seq": 381,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_72390c37",
     "stage": "reprisal"
   },
   {
-    "seq": 381,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_72390a84",
-    "stage": "reprisal"
-  },
-  {
     "seq": 382,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72390f9d",
+    "place": "plc_72390a84",
     "stage": "open conflict"
   },
   {
     "seq": 383,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72390dea",
-    "stage": "open conflict"
+    "place": "plc_72390f9d",
+    "stage": "reprisal"
   },
   {
     "seq": 384,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7238f7d3",
+    "place": "plc_72390dea",
     "stage": "open conflict"
   },
   {
     "seq": 385,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7238f620",
+    "place": "plc_7238f7d3",
     "stage": "open conflict"
   },
   {
     "seq": 386,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72309250",
-    "stage": "reprisal"
+    "place": "plc_7238f620",
+    "stage": "open conflict"
   },
   {
     "seq": 387,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72309403",
+    "place": "plc_72309250",
     "stage": "reprisal"
   },
   {
     "seq": 388,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_723095b6",
+    "place": "plc_72309403",
     "stage": "reprisal"
   },
   {
     "seq": 389,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72309769",
+    "place": "plc_723095b6",
     "stage": "reprisal"
   },
   {
     "seq": 390,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7230991c",
+    "place": "plc_72309769",
     "stage": "reprisal"
   },
   {
     "seq": 391,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72309acf",
-    "stage": "open conflict"
+    "place": "plc_7230991c",
+    "stage": "reprisal"
   },
   {
     "seq": 392,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72309c82",
+    "place": "plc_72309acf",
     "stage": "reprisal"
   },
   {
     "seq": 393,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72309e35",
+    "place": "plc_72309c82",
     "stage": "reprisal"
   },
   {
     "seq": 394,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72309fe8",
+    "place": "plc_72309e35",
     "stage": "reprisal"
   },
   {
     "seq": 395,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7230a19b",
+    "place": "plc_72309fe8",
     "stage": "open conflict"
   },
   {
     "seq": 396,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7232d259",
-    "stage": "open conflict"
+    "place": "plc_7230a19b",
+    "stage": "reprisal"
   },
   {
     "seq": 397,
+    "time": 0,
+    "kind": "violence.incident",
+    "place": "plc_7232d259",
+    "stage": "reprisal"
+  },
+  {
+    "seq": 398,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7232d0a6",
     "stage": "open conflict"
   },
   {
-    "seq": 398,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_7232cef3",
-    "stage": "reprisal"
-  },
-  {
     "seq": 399,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7232cd40",
-    "stage": "reprisal"
+    "place": "plc_7232cef3",
+    "stage": "open conflict"
   },
   {
     "seq": 400,
+    "time": 0,
+    "kind": "violence.incident",
+    "place": "plc_7232cd40",
+    "stage": "open conflict"
+  },
+  {
+    "seq": 401,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7232d925",
     "stage": "reprisal"
   },
   {
-    "seq": 401,
+    "seq": 402,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7232d772",
-    "stage": "open conflict"
+    "stage": "reprisal"
   },
   {
-    "seq": 402,
+    "seq": 403,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_7232d5bf",
     "stage": "open conflict"
   },
   {
-    "seq": 403,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_7232d40c",
-    "stage": "open conflict"
-  },
-  {
     "seq": 404,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7232dff1",
-    "stage": "open conflict"
+    "place": "plc_7232d40c",
+    "stage": "reprisal"
   },
   {
     "seq": 405,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7232de3e",
+    "place": "plc_7232dff1",
     "stage": "reprisal"
   },
   {
     "seq": 406,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72414226",
-    "stage": "reprisal"
+    "place": "plc_7232de3e",
+    "stage": "open conflict"
   },
   {
     "seq": 407,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_724143d9",
+    "place": "plc_72414226",
     "stage": "reprisal"
   },
   {
     "seq": 408,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72413ec0",
-    "stage": "reprisal"
+    "place": "plc_724143d9",
+    "stage": "open conflict"
   },
   {
     "seq": 409,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72414073",
-    "stage": "reprisal"
+    "place": "plc_72413ec0",
+    "stage": "open conflict"
   },
   {
     "seq": 410,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_724148f2",
+    "place": "plc_72414073",
     "stage": "open conflict"
   },
   {
     "seq": 411,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72414aa5",
+    "place": "plc_724148f2",
     "stage": "open conflict"
   },
   {
     "seq": 412,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7241458c",
-    "stage": "riot"
+    "place": "plc_72414aa5",
+    "stage": "reprisal"
   },
   {
     "seq": 413,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_7241473f",
+    "place": "plc_7241458c",
     "stage": "reprisal"
   },
   {
     "seq": 414,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72414fbe",
+    "place": "plc_7241473f",
     "stage": "open conflict"
   },
   {
     "seq": 415,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72415171",
+    "place": "plc_72414fbe",
     "stage": "reprisal"
   },
   {
     "seq": 416,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72445baf",
-    "stage": "riot"
+    "place": "plc_72415171",
+    "stage": "open conflict"
   },
   {
     "seq": 417,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_724459fc",
-    "stage": "open conflict"
+    "place": "plc_72445baf",
+    "stage": "reprisal"
   },
   {
     "seq": 418,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72445f15",
-    "stage": "open conflict"
+    "place": "plc_724459fc",
+    "stage": "reprisal"
   },
   {
     "seq": 419,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72445d62",
-    "stage": "open conflict"
+    "place": "plc_72445f15",
+    "stage": "reprisal"
   },
   {
     "seq": 420,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_724454e3",
-    "stage": "open conflict"
+    "place": "plc_72445d62",
+    "stage": "reprisal"
   },
   {
     "seq": 421,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72445330",
+    "place": "plc_724454e3",
     "stage": "reprisal"
   },
   {
     "seq": 422,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72445849",
-    "stage": "open conflict"
+    "place": "plc_72445330",
+    "stage": "reprisal"
   },
   {
     "seq": 423,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72445696",
+    "place": "plc_72445849",
     "stage": "reprisal"
   },
   {
     "seq": 424,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72446947",
+    "place": "plc_72445696",
     "stage": "reprisal"
   },
   {
     "seq": 425,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_72446794",
+    "place": "plc_72446947",
     "stage": "reprisal"
   },
   {
     "seq": 426,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_723c1ef4",
+    "place": "plc_72446794",
     "stage": "reprisal"
   },
   {
     "seq": 427,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_723c20a7",
+    "place": "plc_723c1ef4",
     "stage": "reprisal"
   },
   {
     "seq": 428,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_723c225a",
-    "stage": "reprisal"
+    "place": "plc_723c20a7",
+    "stage": "open conflict"
   },
   {
     "seq": 429,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_723c240d",
-    "stage": "open conflict"
+    "place": "plc_723c225a",
+    "stage": "reprisal"
   },
   {
     "seq": 430,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_723c1828",
-    "stage": "open conflict"
+    "place": "plc_723c240d",
+    "stage": "reprisal"
   },
   {
     "seq": 431,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_723c19db",
-    "stage": "open conflict"
+    "place": "plc_723c1828",
+    "stage": "reprisal"
   },
   {
     "seq": 432,
+    "time": 0,
+    "kind": "violence.incident",
+    "place": "plc_723c19db",
+    "stage": "reprisal"
+  },
+  {
+    "seq": 433,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_723c1b8e",
     "stage": "open conflict"
   },
   {
-    "seq": 433,
+    "seq": 434,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_723c1d41",
     "stage": "open conflict"
   },
   {
-    "seq": 434,
+    "seq": 435,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_723c115c",
-    "stage": "open conflict"
+    "stage": "reprisal"
   },
   {
-    "seq": 435,
+    "seq": 436,
     "time": 0,
     "kind": "violence.incident",
     "place": "plc_723c130f",
     "stage": "open conflict"
   },
   {
-    "seq": 436,
-    "time": 0,
-    "kind": "violence.incident",
-    "place": "plc_723e5efd",
-    "stage": "reprisal"
-  },
-  {
     "seq": 437,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_724cceca",
-    "stage": "reprisal"
+    "place": "plc_723e5efd",
+    "stage": "open conflict"
   },
   {
     "seq": 438,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_724cd07d",
+    "place": "plc_723e5831",
     "stage": "reprisal"
   },
   {
     "seq": 439,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_724cc7fe",
+    "place": "plc_723e5318",
     "stage": "reprisal"
   },
   {
     "seq": 440,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_724cc132",
+    "place": "plc_723e5165",
     "stage": "reprisal"
   },
   {
     "seq": 441,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_724fbc25",
-    "stage": "reprisal"
+    "place": "plc_724cc7fe",
+    "stage": "open conflict"
   },
   {
     "seq": 442,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_59ae2c51",
-    "stage": "reprisal"
+    "place": "plc_724cc498",
+    "stage": "open conflict"
   },
   {
     "seq": 443,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_59ae331d",
+    "place": "plc_724fb8bf",
     "stage": "reprisal"
   },
   {
     "seq": 444,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_59ab0f62",
-    "stage": "reprisal"
+    "place": "plc_59ab1115",
+    "stage": "open conflict"
   },
   {
     "seq": 445,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_59a7f273",
+    "place": "plc_59ab0bfc",
     "stage": "reprisal"
   },
   {
     "seq": 446,
     "time": 0,
     "kind": "violence.incident",
-    "place": "plc_59a801be",
-    "stage": "open conflict"
+    "place": "plc_59a7fca5",
+    "stage": "reprisal"
   },
   {
     "seq": 447,
     "time": 0,
-    "kind": "director.scheduled",
-    "beat": "quarantine",
-    "place": "plc_77773b3d"
+    "kind": "violence.incident",
+    "place": "plc_59a5b783",
+    "stage": "open conflict"
   },
   {
     "seq": 448,
     "time": 0,
-    "kind": "director.scheduled",
-    "beat": "raid",
-    "place": "plc_723c1ef4"
+    "kind": "violence.incident",
+    "place": "plc_59a5bae9",
+    "stage": "reprisal"
   },
   {
     "seq": 449,
     "time": 0,
     "kind": "director.scheduled",
-    "beat": "escalate",
-    "place": "plc_6b506e26"
+    "beat": "raid",
+    "place": "plc_777d3123"
   },
   {
     "seq": 450,
     "time": 0,
     "kind": "director.scheduled",
     "beat": "raid",
-    "place": "plc_697ae78c"
+    "place": "plc_723c1b8e"
   },
   {
     "seq": 451,
     "time": 0,
     "kind": "director.scheduled",
     "beat": "escalate",
-    "place": "plc_69810eb9"
+    "place": "plc_6b506c73"
   },
   {
     "seq": 452,
     "time": 0,
     "kind": "director.scheduled",
     "beat": "raid",
-    "place": "plc_697dfbfc"
+    "place": "plc_697ae426"
+  },
+  {
+    "seq": 453,
+    "time": 0,
+    "kind": "director.scheduled",
+    "beat": "escalate",
+    "place": "plc_69843427"
+  },
+  {
+    "seq": 454,
+    "time": 0,
+    "kind": "director.scheduled",
+    "beat": "raid",
+    "place": "plc_697dfdaf"
   }
 ]

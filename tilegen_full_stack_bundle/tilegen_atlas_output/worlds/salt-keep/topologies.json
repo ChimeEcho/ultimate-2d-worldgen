@@ -320,8 +320,12 @@
     "edges": 67,
     "adjacency": {
       "plc_64413dbc": {
-        "plc_644136f0": 0.386,
-        "plc_644142d5": 0.143
+        "plc_644142d5": 0.143,
+        "plc_644136f0": 0.386
+      },
+      "plc_644142d5": {
+        "plc_64413dbc": 0.143,
+        "plc_64413f6f": 0.25
       },
       "plc_644136f0": {
         "plc_64413dbc": 0.386,
@@ -329,15 +333,15 @@
         "plc_64414122": 0.115,
         "plc_64413a56": 0.135
       },
-      "plc_644142d5": {
-        "plc_64413dbc": 0.143,
-        "plc_64413f6f": 0.25
-      },
       "plc_64413f6f": {
-        "plc_644142d5": 0.25,
+        "plc_64413c09": 0.207,
         "plc_644136f0": 0.092,
-        "plc_64413a56": 0.177,
-        "plc_64413c09": 0.207
+        "plc_644142d5": 0.25,
+        "plc_64413a56": 0.177
+      },
+      "plc_64413c09": {
+        "plc_64413f6f": 0.207,
+        "plc_5ae4ae85": 0.14
       },
       "plc_64413a56": {
         "plc_64413f6f": 0.177,
@@ -346,28 +350,38 @@
         "plc_5ae4ae85": 0.244,
         "plc_5adeae6d": 0.058
       },
-      "plc_64413c09": {
-        "plc_64413f6f": 0.207,
-        "plc_5ae4ae85": 0.14
-      },
       "plc_64414122": {
-        "plc_644136f0": 0.115,
         "plc_644138a3": 0.053,
+        "plc_644136f0": 0.115,
         "plc_5adea954": 0.128
       },
       "plc_644138a3": {
         "plc_64414122": 0.053,
-        "plc_5ae19a15": 0.252,
-        "plc_64413a56": 0.072,
+        "plc_5ae19196": 0.225,
         "plc_64414b54": 0.13,
-        "plc_5ae19196": 0.225
+        "plc_5ae19a15": 0.252,
+        "plc_64413a56": 0.072
       },
       "plc_5adea954": {
         "plc_64414122": 0.128,
-        "plc_5adea0d5": 0.106,
-        "plc_5adea43b": 0.08,
         "plc_5ae19196": 0.149,
-        "plc_5ae1a0e1": 0.472
+        "plc_5ae1a0e1": 0.472,
+        "plc_5adea0d5": 0.106,
+        "plc_5adea43b": 0.08
+      },
+      "plc_5ae19196": {
+        "plc_644138a3": 0.225,
+        "plc_5adea954": 0.149,
+        "plc_5ade9f22": 0.214,
+        "plc_5ae19a15": 0.077
+      },
+      "plc_64414b54": {
+        "plc_644138a3": 0.13,
+        "plc_5ae18fe3": 0.128,
+        "plc_5ae19a15": 0.171,
+        "plc_5adeae6d": 0.16,
+        "plc_5adea5ee": 0.148,
+        "plc_5adeacba": 0.081
       },
       "plc_5ae19a15": {
         "plc_644138a3": 0.252,
@@ -375,20 +389,6 @@
         "plc_5ade9f22": 0.241,
         "plc_5ae19196": 0.077,
         "plc_5ae18fe3": 0.249
-      },
-      "plc_64414b54": {
-        "plc_644138a3": 0.13,
-        "plc_5ae19a15": 0.171,
-        "plc_5adeacba": 0.081,
-        "plc_5adea5ee": 0.148,
-        "plc_5adeae6d": 0.16,
-        "plc_5ae18fe3": 0.128
-      },
-      "plc_5ae19196": {
-        "plc_644138a3": 0.225,
-        "plc_5adea954": 0.149,
-        "plc_5ade9f22": 0.214,
-        "plc_5ae19a15": 0.077
       },
       "plc_5ae4ae85": {
         "plc_64413a56": 0.244,
@@ -402,36 +402,36 @@
         "plc_64414d07": 0.248,
         "plc_5adea288": 0.193,
         "plc_5ae4ae85": 0.252,
-        "plc_5adeacba": 0.192,
-        "plc_5adeab07": 0.121
-      },
-      "plc_5adeacba": {
-        "plc_64414b54": 0.081,
-        "plc_5adeae6d": 0.192,
-        "plc_5ae19349": 0.163,
-        "plc_5adea5ee": 0.117,
-        "plc_5ae196af": 0.064,
-        "plc_5adeab07": 0.121
-      },
-      "plc_5adea5ee": {
-        "plc_64414b54": 0.148,
-        "plc_5adeacba": 0.117,
-        "plc_5ae196af": 0.103,
-        "plc_5ae19f2e": 0.056,
-        "plc_5ae18fe3": 0.226
+        "plc_5adeab07": 0.121,
+        "plc_5adeacba": 0.192
       },
       "plc_5ae18fe3": {
         "plc_64414b54": 0.128,
         "plc_5adea5ee": 0.226,
         "plc_5ade9f22": 0.058,
-        "plc_5ae19a15": 0.249,
         "plc_5ae4a96c": 0.195,
-        "plc_5ae19f2e": 0.22
+        "plc_5ae19f2e": 0.22,
+        "plc_5ae19a15": 0.249
+      },
+      "plc_5adea5ee": {
+        "plc_64414b54": 0.148,
+        "plc_5adeacba": 0.117,
+        "plc_5ae19f2e": 0.056,
+        "plc_5ae196af": 0.103,
+        "plc_5ae18fe3": 0.226
+      },
+      "plc_5adeacba": {
+        "plc_64414b54": 0.081,
+        "plc_5adeae6d": 0.192,
+        "plc_5ae19349": 0.163,
+        "plc_5ae196af": 0.064,
+        "plc_5adeab07": 0.121,
+        "plc_5adea5ee": 0.117
       },
       "plc_64414d07": {
-        "plc_5adea288": 0.104,
+        "plc_5adeae6d": 0.248,
         "plc_5ae4ae85": 0.054,
-        "plc_5adeae6d": 0.248
+        "plc_5adea288": 0.104
       },
       "plc_5adea288": {
         "plc_64414d07": 0.104,
@@ -442,15 +442,15 @@
       "plc_5adeab07": {
         "plc_5adeae6d": 0.121,
         "plc_5adeacba": 0.121,
+        "plc_5ae19349": 0.234,
         "plc_5adea288": 0.122,
-        "plc_5ae194fc": 0.223,
-        "plc_5ae19349": 0.234
+        "plc_5ae194fc": 0.223
       },
       "plc_5ae19349": {
         "plc_5adeacba": 0.163,
         "plc_5adeab07": 0.234,
-        "plc_5ae194fc": 0.061,
-        "plc_5ae196af": 0.149
+        "plc_5ae196af": 0.149,
+        "plc_5ae194fc": 0.061
       },
       "plc_5ae196af": {
         "plc_5adeacba": 0.064,
@@ -462,6 +462,10 @@
         "plc_5adea288": 0.151,
         "plc_5ae19349": 0.061
       },
+      "plc_5ae1a0e1": {
+        "plc_5adea954": 0.472,
+        "plc_5adea43b": 0.442
+      },
       "plc_5adea0d5": {
         "plc_5adea954": 0.106,
         "plc_5adea7a1": 0.074,
@@ -471,10 +475,6 @@
         "plc_5adea954": 0.08,
         "plc_5adea7a1": 0.1,
         "plc_5ae1a0e1": 0.442
-      },
-      "plc_5ae1a0e1": {
-        "plc_5adea954": 0.472,
-        "plc_5adea43b": 0.442
       },
       "plc_5adea7a1": {
         "plc_5adea43b": 0.1,
@@ -489,14 +489,14 @@
       "plc_5ae19f2e": {
         "plc_5adea5ee": 0.056,
         "plc_5ae18fe3": 0.22,
-        "plc_5ae4ab1f": 0.22,
-        "plc_5ae4a96c": 0.076
+        "plc_5ae4a96c": 0.076,
+        "plc_5ae4ab1f": 0.22
       },
       "plc_5ade9f22": {
         "plc_5adea0d5": 0.17,
+        "plc_5ae19196": 0.214,
         "plc_5ae19a15": 0.241,
         "plc_5ae18e30": 0.231,
-        "plc_5ae19196": 0.214,
         "plc_5ae18fe3": 0.058
       },
       "plc_5ae19862": {
@@ -538,18 +538,18 @@
         "plc_64414122": 1.0
       },
       "plc_64413f6f": {
+        "plc_64413c09": 1.0,
         "plc_644142d5": 1.0,
-        "plc_64413a56": 1.0,
-        "plc_64413c09": 1.0
+        "plc_64413a56": 1.0
+      },
+      "plc_64413c09": {
+        "plc_64413f6f": 1.0,
+        "plc_5ae4ae85": 1.0
       },
       "plc_644142d5": {
         "plc_64413f6f": 1.0
       },
       "plc_64413a56": {
-        "plc_64413f6f": 1.0,
-        "plc_5ae4ae85": 1.0
-      },
-      "plc_64413c09": {
         "plc_64413f6f": 1.0,
         "plc_5ae4ae85": 1.0
       },
@@ -559,55 +559,33 @@
       },
       "plc_5adea954": {
         "plc_64414122": 1.0,
+        "plc_5ae1a0e1": 1.0,
         "plc_5adea0d5": 1.0,
-        "plc_5adea43b": 1.0,
-        "plc_5ae1a0e1": 1.0
+        "plc_5adea43b": 1.0
       },
       "plc_644138a3": {
-        "plc_5ae19a15": 1.0,
-        "plc_5ae19196": 1.0
-      },
-      "plc_5ae19a15": {
-        "plc_644138a3": 1.0,
-        "plc_5ade9f22": 1.0,
-        "plc_5ae19196": 1.0
+        "plc_5ae19196": 1.0,
+        "plc_5ae19a15": 1.0
       },
       "plc_5ae19196": {
         "plc_644138a3": 1.0,
         "plc_5ade9f22": 1.0,
         "plc_5ae19a15": 1.0
       },
+      "plc_5ae19a15": {
+        "plc_644138a3": 1.0,
+        "plc_5ade9f22": 1.0,
+        "plc_5ae19196": 1.0
+      },
       "plc_5ae4ae85": {
         "plc_64413a56": 1.0,
         "plc_64413c09": 1.0
       },
       "plc_64414b54": {
-        "plc_5adeacba": 1.0,
-        "plc_5adea5ee": 1.0,
+        "plc_5ae18fe3": 1.0,
         "plc_5adeae6d": 1.0,
-        "plc_5ae18fe3": 1.0
-      },
-      "plc_5adeacba": {
-        "plc_64414b54": 1.0,
-        "plc_5adeae6d": 1.0,
-        "plc_5ae19349": 1.0,
         "plc_5adea5ee": 1.0,
-        "plc_5ae196af": 1.0,
-        "plc_5adeab07": 1.0
-      },
-      "plc_5adea5ee": {
-        "plc_64414b54": 1.0,
-        "plc_5adeacba": 1.0,
-        "plc_5ae196af": 1.0,
-        "plc_5ae19f2e": 1.0,
-        "plc_5ae18fe3": 1.0
-      },
-      "plc_5adeae6d": {
-        "plc_64414b54": 1.0,
-        "plc_64414d07": 1.0,
-        "plc_5adea288": 1.0,
-        "plc_5adeacba": 1.0,
-        "plc_5adeab07": 1.0
+        "plc_5adeacba": 1.0
       },
       "plc_5ae18fe3": {
         "plc_64414b54": 1.0,
@@ -615,9 +593,31 @@
         "plc_5ae4a96c": 1.0,
         "plc_5ae19f2e": 1.0
       },
-      "plc_64414d07": {
+      "plc_5adeae6d": {
+        "plc_64414b54": 1.0,
+        "plc_64414d07": 1.0,
         "plc_5adea288": 1.0,
-        "plc_5adeae6d": 1.0
+        "plc_5adeab07": 1.0,
+        "plc_5adeacba": 1.0
+      },
+      "plc_5adea5ee": {
+        "plc_64414b54": 1.0,
+        "plc_5adeacba": 1.0,
+        "plc_5ae19f2e": 1.0,
+        "plc_5ae196af": 1.0,
+        "plc_5ae18fe3": 1.0
+      },
+      "plc_5adeacba": {
+        "plc_64414b54": 1.0,
+        "plc_5adeae6d": 1.0,
+        "plc_5ae19349": 1.0,
+        "plc_5ae196af": 1.0,
+        "plc_5adeab07": 1.0,
+        "plc_5adea5ee": 1.0
+      },
+      "plc_64414d07": {
+        "plc_5adeae6d": 1.0,
+        "plc_5adea288": 1.0
       },
       "plc_5adea288": {
         "plc_64414d07": 1.0,
@@ -628,15 +628,15 @@
       "plc_5adeab07": {
         "plc_5adeae6d": 1.0,
         "plc_5adeacba": 1.0,
+        "plc_5ae19349": 1.0,
         "plc_5adea288": 1.0,
-        "plc_5ae194fc": 1.0,
-        "plc_5ae19349": 1.0
+        "plc_5ae194fc": 1.0
       },
       "plc_5ae19349": {
         "plc_5adeacba": 1.0,
         "plc_5adeab07": 1.0,
-        "plc_5ae194fc": 1.0,
-        "plc_5ae196af": 1.0
+        "plc_5ae196af": 1.0,
+        "plc_5ae194fc": 1.0
       },
       "plc_5ae196af": {
         "plc_5adeacba": 1.0,
@@ -648,6 +648,10 @@
         "plc_5adea288": 1.0,
         "plc_5ae19349": 1.0
       },
+      "plc_5ae1a0e1": {
+        "plc_5adea954": 1.0,
+        "plc_5adea43b": 1.0
+      },
       "plc_5adea0d5": {
         "plc_5adea954": 1.0,
         "plc_5adea7a1": 1.0
@@ -657,10 +661,6 @@
         "plc_5adea7a1": 1.0,
         "plc_5ae1a0e1": 1.0
       },
-      "plc_5ae1a0e1": {
-        "plc_5adea954": 1.0,
-        "plc_5adea43b": 1.0
-      },
       "plc_5adea7a1": {
         "plc_5adea43b": 1.0,
         "plc_5adea0d5": 1.0
@@ -668,13 +668,13 @@
       "plc_5ae19f2e": {
         "plc_5adea5ee": 1.0,
         "plc_5ae18fe3": 1.0,
-        "plc_5ae4ab1f": 1.0,
-        "plc_5ae4a96c": 1.0
+        "plc_5ae4a96c": 1.0,
+        "plc_5ae4ab1f": 1.0
       },
       "plc_5ade9f22": {
+        "plc_5ae19196": 1.0,
         "plc_5ae19a15": 1.0,
-        "plc_5ae18e30": 1.0,
-        "plc_5ae19196": 1.0
+        "plc_5ae18e30": 1.0
       },
       "plc_5ae18e30": {
         "plc_5ade9f22": 1.0,
@@ -708,39 +708,53 @@
     "edges": 55,
     "adjacency": {
       "plc_64413dbc": {
-        "plc_644136f0": 1.075,
-        "plc_644142d5": 1.0
+        "plc_644142d5": 1.0,
+        "plc_644136f0": 1.075
+      },
+      "plc_644142d5": {
+        "plc_64413dbc": 1.0,
+        "plc_64413f6f": 1.0
       },
       "plc_644136f0": {
         "plc_64413dbc": 1.075,
         "plc_64413f6f": 1.075,
         "plc_64414122": 1.075
       },
-      "plc_644142d5": {
-        "plc_64413dbc": 1.0,
-        "plc_64413f6f": 1.0
-      },
       "plc_64413f6f": {
-        "plc_644142d5": 1.0,
-        "plc_644136f0": 1.075
+        "plc_644136f0": 1.075,
+        "plc_644142d5": 1.0
       },
       "plc_64414122": {
-        "plc_644136f0": 1.075,
         "plc_644138a3": 1.0,
+        "plc_644136f0": 1.075,
         "plc_5adea954": 1.0
       },
       "plc_644138a3": {
         "plc_64414122": 1.0,
-        "plc_5ae19a15": 1.071,
+        "plc_5ae19196": 1.033,
         "plc_64414b54": 1.0,
-        "plc_5ae19196": 1.033
+        "plc_5ae19a15": 1.071
       },
       "plc_5adea954": {
         "plc_64414122": 1.0,
-        "plc_5adea0d5": 1.059,
-        "plc_5adea43b": 1.0,
         "plc_5ae19196": 1.033,
-        "plc_5ae1a0e1": 1.0
+        "plc_5ae1a0e1": 1.0,
+        "plc_5adea0d5": 1.059,
+        "plc_5adea43b": 1.0
+      },
+      "plc_5ae19196": {
+        "plc_644138a3": 1.033,
+        "plc_5adea954": 1.033,
+        "plc_5ade9f22": 1.033,
+        "plc_5ae19a15": 1.071
+      },
+      "plc_64414b54": {
+        "plc_644138a3": 1.0,
+        "plc_5ae18fe3": 1.096,
+        "plc_5ae19a15": 1.071,
+        "plc_5adeae6d": 1.033,
+        "plc_5adea5ee": 1.021,
+        "plc_5adeacba": 1.159
       },
       "plc_5ae19a15": {
         "plc_644138a3": 1.071,
@@ -749,54 +763,44 @@
         "plc_5ae19196": 1.071,
         "plc_5ae18fe3": 1.071
       },
-      "plc_64414b54": {
-        "plc_644138a3": 1.0,
-        "plc_5ae19a15": 1.071,
-        "plc_5adeacba": 1.159,
-        "plc_5adea5ee": 1.021,
-        "plc_5adeae6d": 1.033,
-        "plc_5ae18fe3": 1.096
-      },
-      "plc_5ae19196": {
-        "plc_644138a3": 1.033,
-        "plc_5adea954": 1.033,
-        "plc_5ade9f22": 1.033,
-        "plc_5ae19a15": 1.071
-      },
-      "plc_5adeacba": {
-        "plc_64414b54": 1.159,
-        "plc_5adeae6d": 1.159,
-        "plc_5ae19349": 1.087,
-        "plc_5adea5ee": 1.021,
-        "plc_5ae196af": 1.0,
-        "plc_5adeab07": 1.0
-      },
-      "plc_5adea5ee": {
-        "plc_64414b54": 1.021,
-        "plc_5adeacba": 1.021,
-        "plc_5ae196af": 1.0,
+      "plc_5ae18fe3": {
+        "plc_64414b54": 1.096,
+        "plc_5adea5ee": 1.096,
+        "plc_5ade9f22": 1.096,
         "plc_5ae19f2e": 1.1,
-        "plc_5ae18fe3": 1.096
+        "plc_5ae19a15": 1.071
       },
       "plc_5adeae6d": {
         "plc_64414b54": 1.033,
         "plc_64414d07": 1.033,
         "plc_5adea288": 1.106,
         "plc_5ae4ae85": 1.023,
-        "plc_5adeacba": 1.159,
-        "plc_5adeab07": 1.0
+        "plc_5adeab07": 1.0,
+        "plc_5adeacba": 1.159
       },
-      "plc_5ae18fe3": {
-        "plc_64414b54": 1.096,
-        "plc_5adea5ee": 1.096,
-        "plc_5ade9f22": 1.096,
-        "plc_5ae19a15": 1.071,
-        "plc_5ae19f2e": 1.1
+      "plc_5adea5ee": {
+        "plc_64414b54": 1.021,
+        "plc_5adeacba": 1.021,
+        "plc_5ae19f2e": 1.1,
+        "plc_5ae196af": 1.0,
+        "plc_5ae18fe3": 1.096
+      },
+      "plc_5adeacba": {
+        "plc_64414b54": 1.159,
+        "plc_5adeae6d": 1.159,
+        "plc_5ae19349": 1.087,
+        "plc_5ae196af": 1.0,
+        "plc_5adeab07": 1.0,
+        "plc_5adea5ee": 1.021
       },
       "plc_64414d07": {
-        "plc_5adea288": 1.106,
+        "plc_5adeae6d": 1.033,
         "plc_5ae4ae85": 1.023,
-        "plc_5adeae6d": 1.033
+        "plc_5adea288": 1.106
+      },
+      "plc_5ae4ae85": {
+        "plc_64414d07": 1.023,
+        "plc_5adeae6d": 1.023
       },
       "plc_5adea288": {
         "plc_64414d07": 1.106,
@@ -804,22 +808,18 @@
         "plc_5adeab07": 1.106,
         "plc_5ae194fc": 1.025
       },
-      "plc_5ae4ae85": {
-        "plc_64414d07": 1.023,
-        "plc_5adeae6d": 1.023
-      },
       "plc_5adeab07": {
         "plc_5adeae6d": 1.0,
         "plc_5adeacba": 1.0,
+        "plc_5ae19349": 1.087,
         "plc_5adea288": 1.106,
-        "plc_5ae194fc": 1.025,
-        "plc_5ae19349": 1.087
+        "plc_5ae194fc": 1.025
       },
       "plc_5ae19349": {
         "plc_5adeacba": 1.087,
         "plc_5adeab07": 1.087,
-        "plc_5ae194fc": 1.025,
-        "plc_5ae196af": 1.0
+        "plc_5ae196af": 1.0,
+        "plc_5ae194fc": 1.025
       },
       "plc_5ae196af": {
         "plc_5adeacba": 1.0,
@@ -831,6 +831,10 @@
         "plc_5adea288": 1.025,
         "plc_5ae19349": 1.025
       },
+      "plc_5ae1a0e1": {
+        "plc_5adea954": 1.0,
+        "plc_5adea43b": 1.0
+      },
       "plc_5adea0d5": {
         "plc_5adea954": 1.059,
         "plc_5adea7a1": 1.059,
@@ -840,10 +844,6 @@
         "plc_5adea954": 1.0,
         "plc_5adea7a1": 1.0,
         "plc_5ae1a0e1": 1.0
-      },
-      "plc_5ae1a0e1": {
-        "plc_5adea954": 1.0,
-        "plc_5adea43b": 1.0
       },
       "plc_5adea7a1": {
         "plc_5adea43b": 1.0,
@@ -862,9 +862,9 @@
       },
       "plc_5ade9f22": {
         "plc_5adea0d5": 1.133,
+        "plc_5ae19196": 1.033,
         "plc_5ae19a15": 1.071,
         "plc_5ae18e30": 1.002,
-        "plc_5ae19196": 1.033,
         "plc_5ae18fe3": 1.096
       },
       "plc_5ae19862": {
@@ -905,8 +905,12 @@
     "edges": 67,
     "adjacency": {
       "plc_64413dbc": {
-        "plc_644136f0": 1.0,
-        "plc_644142d5": 1.0
+        "plc_644142d5": 1.0,
+        "plc_644136f0": 1.0
+      },
+      "plc_644142d5": {
+        "plc_64413dbc": 1.0,
+        "plc_64413f6f": 1.0
       },
       "plc_644136f0": {
         "plc_64413dbc": 1.0,
@@ -914,15 +918,15 @@
         "plc_64414122": 1.0,
         "plc_64413a56": 1.0
       },
-      "plc_644142d5": {
-        "plc_64413dbc": 1.0,
-        "plc_64413f6f": 1.0
-      },
       "plc_64413f6f": {
-        "plc_644142d5": 1.0,
+        "plc_64413c09": 1.0,
         "plc_644136f0": 1.0,
-        "plc_64413a56": 1.0,
-        "plc_64413c09": 1.0
+        "plc_644142d5": 1.0,
+        "plc_64413a56": 1.0
+      },
+      "plc_64413c09": {
+        "plc_64413f6f": 1.0,
+        "plc_5ae4ae85": 1.0
       },
       "plc_64413a56": {
         "plc_64413f6f": 1.0,
@@ -931,28 +935,38 @@
         "plc_5ae4ae85": 1.0,
         "plc_5adeae6d": 1.0
       },
-      "plc_64413c09": {
-        "plc_64413f6f": 1.0,
-        "plc_5ae4ae85": 1.0
-      },
       "plc_64414122": {
-        "plc_644136f0": 1.0,
         "plc_644138a3": 1.0,
+        "plc_644136f0": 1.0,
         "plc_5adea954": 1.0
       },
       "plc_644138a3": {
         "plc_64414122": 1.0,
-        "plc_5ae19a15": 1.0,
-        "plc_64413a56": 1.0,
+        "plc_5ae19196": 1.0,
         "plc_64414b54": 1.0,
-        "plc_5ae19196": 1.0
+        "plc_5ae19a15": 1.0,
+        "plc_64413a56": 1.0
       },
       "plc_5adea954": {
         "plc_64414122": 1.0,
-        "plc_5adea0d5": 1.0,
-        "plc_5adea43b": 1.0,
         "plc_5ae19196": 1.0,
-        "plc_5ae1a0e1": 1.0
+        "plc_5ae1a0e1": 1.0,
+        "plc_5adea0d5": 1.0,
+        "plc_5adea43b": 1.0
+      },
+      "plc_5ae19196": {
+        "plc_644138a3": 1.0,
+        "plc_5adea954": 1.0,
+        "plc_5ade9f22": 1.0,
+        "plc_5ae19a15": 1.0
+      },
+      "plc_64414b54": {
+        "plc_644138a3": 1.0,
+        "plc_5ae18fe3": 1.0,
+        "plc_5ae19a15": 1.0,
+        "plc_5adeae6d": 1.0,
+        "plc_5adea5ee": 1.0,
+        "plc_5adeacba": 1.0
       },
       "plc_5ae19a15": {
         "plc_644138a3": 1.0,
@@ -960,20 +974,6 @@
         "plc_5ade9f22": 1.0,
         "plc_5ae19196": 1.0,
         "plc_5ae18fe3": 1.0
-      },
-      "plc_64414b54": {
-        "plc_644138a3": 1.0,
-        "plc_5ae19a15": 1.0,
-        "plc_5adeacba": 1.0,
-        "plc_5adea5ee": 1.0,
-        "plc_5adeae6d": 1.0,
-        "plc_5ae18fe3": 1.0
-      },
-      "plc_5ae19196": {
-        "plc_644138a3": 1.0,
-        "plc_5adea954": 1.0,
-        "plc_5ade9f22": 1.0,
-        "plc_5ae19a15": 1.0
       },
       "plc_5ae4ae85": {
         "plc_64413a56": 1.0,
@@ -987,36 +987,36 @@
         "plc_64414d07": 1.0,
         "plc_5adea288": 1.0,
         "plc_5ae4ae85": 1.0,
-        "plc_5adeacba": 1.0,
-        "plc_5adeab07": 1.0
-      },
-      "plc_5adeacba": {
-        "plc_64414b54": 1.0,
-        "plc_5adeae6d": 1.0,
-        "plc_5ae19349": 1.0,
-        "plc_5adea5ee": 1.0,
-        "plc_5ae196af": 1.0,
-        "plc_5adeab07": 1.0
-      },
-      "plc_5adea5ee": {
-        "plc_64414b54": 1.0,
-        "plc_5adeacba": 1.0,
-        "plc_5ae196af": 1.0,
-        "plc_5ae19f2e": 1.0,
-        "plc_5ae18fe3": 1.0
+        "plc_5adeab07": 1.0,
+        "plc_5adeacba": 1.0
       },
       "plc_5ae18fe3": {
         "plc_64414b54": 1.0,
         "plc_5adea5ee": 1.0,
         "plc_5ade9f22": 1.0,
-        "plc_5ae19a15": 1.0,
         "plc_5ae4a96c": 1.0,
-        "plc_5ae19f2e": 1.0
+        "plc_5ae19f2e": 1.0,
+        "plc_5ae19a15": 1.0
+      },
+      "plc_5adea5ee": {
+        "plc_64414b54": 1.0,
+        "plc_5adeacba": 1.0,
+        "plc_5ae19f2e": 1.0,
+        "plc_5ae196af": 1.0,
+        "plc_5ae18fe3": 1.0
+      },
+      "plc_5adeacba": {
+        "plc_64414b54": 1.0,
+        "plc_5adeae6d": 1.0,
+        "plc_5ae19349": 1.0,
+        "plc_5ae196af": 1.0,
+        "plc_5adeab07": 1.0,
+        "plc_5adea5ee": 1.0
       },
       "plc_64414d07": {
-        "plc_5adea288": 1.0,
+        "plc_5adeae6d": 1.0,
         "plc_5ae4ae85": 1.0,
-        "plc_5adeae6d": 1.0
+        "plc_5adea288": 1.0
       },
       "plc_5adea288": {
         "plc_64414d07": 1.0,
@@ -1027,15 +1027,15 @@
       "plc_5adeab07": {
         "plc_5adeae6d": 1.0,
         "plc_5adeacba": 1.0,
+        "plc_5ae19349": 1.0,
         "plc_5adea288": 1.0,
-        "plc_5ae194fc": 1.0,
-        "plc_5ae19349": 1.0
+        "plc_5ae194fc": 1.0
       },
       "plc_5ae19349": {
         "plc_5adeacba": 1.0,
         "plc_5adeab07": 1.0,
-        "plc_5ae194fc": 1.0,
-        "plc_5ae196af": 1.0
+        "plc_5ae196af": 1.0,
+        "plc_5ae194fc": 1.0
       },
       "plc_5ae196af": {
         "plc_5adeacba": 1.0,
@@ -1047,6 +1047,10 @@
         "plc_5adea288": 1.0,
         "plc_5ae19349": 1.0
       },
+      "plc_5ae1a0e1": {
+        "plc_5adea954": 1.0,
+        "plc_5adea43b": 1.0
+      },
       "plc_5adea0d5": {
         "plc_5adea954": 1.0,
         "plc_5adea7a1": 1.0,
@@ -1056,10 +1060,6 @@
         "plc_5adea954": 1.0,
         "plc_5adea7a1": 1.0,
         "plc_5ae1a0e1": 1.0
-      },
-      "plc_5ae1a0e1": {
-        "plc_5adea954": 1.0,
-        "plc_5adea43b": 1.0
       },
       "plc_5adea7a1": {
         "plc_5adea43b": 1.0,
@@ -1074,14 +1074,14 @@
       "plc_5ae19f2e": {
         "plc_5adea5ee": 1.0,
         "plc_5ae18fe3": 1.0,
-        "plc_5ae4ab1f": 1.0,
-        "plc_5ae4a96c": 1.0
+        "plc_5ae4a96c": 1.0,
+        "plc_5ae4ab1f": 1.0
       },
       "plc_5ade9f22": {
         "plc_5adea0d5": 1.0,
+        "plc_5ae19196": 1.0,
         "plc_5ae19a15": 1.0,
         "plc_5ae18e30": 1.0,
-        "plc_5ae19196": 1.0,
         "plc_5ae18fe3": 1.0
       },
       "plc_5ae19862": {
@@ -1116,8 +1116,12 @@
     "edges": 67,
     "adjacency": {
       "plc_64413dbc": {
-        "plc_644136f0": 1.0,
-        "plc_644142d5": 1.0
+        "plc_644142d5": 1.0,
+        "plc_644136f0": 1.0
+      },
+      "plc_644142d5": {
+        "plc_64413dbc": 1.0,
+        "plc_64413f6f": 1.0
       },
       "plc_644136f0": {
         "plc_64413dbc": 1.0,
@@ -1125,15 +1129,15 @@
         "plc_64414122": 1.0,
         "plc_64413a56": 1.0
       },
-      "plc_644142d5": {
-        "plc_64413dbc": 1.0,
-        "plc_64413f6f": 1.0
-      },
       "plc_64413f6f": {
-        "plc_644142d5": 1.0,
+        "plc_64413c09": 1.0,
         "plc_644136f0": 1.0,
-        "plc_64413a56": 1.0,
-        "plc_64413c09": 1.0
+        "plc_644142d5": 1.0,
+        "plc_64413a56": 1.0
+      },
+      "plc_64413c09": {
+        "plc_64413f6f": 1.0,
+        "plc_5ae4ae85": 1.0
       },
       "plc_64413a56": {
         "plc_64413f6f": 1.0,
@@ -1142,28 +1146,38 @@
         "plc_5ae4ae85": 1.0,
         "plc_5adeae6d": 1.0
       },
-      "plc_64413c09": {
-        "plc_64413f6f": 1.0,
-        "plc_5ae4ae85": 1.0
-      },
       "plc_64414122": {
-        "plc_644136f0": 1.0,
         "plc_644138a3": 1.0,
+        "plc_644136f0": 1.0,
         "plc_5adea954": 1.0
       },
       "plc_644138a3": {
         "plc_64414122": 1.0,
-        "plc_5ae19a15": 1.0,
-        "plc_64413a56": 1.0,
+        "plc_5ae19196": 1.0,
         "plc_64414b54": 1.0,
-        "plc_5ae19196": 1.0
+        "plc_5ae19a15": 1.0,
+        "plc_64413a56": 1.0
       },
       "plc_5adea954": {
         "plc_64414122": 1.0,
-        "plc_5adea0d5": 1.0,
-        "plc_5adea43b": 1.0,
         "plc_5ae19196": 1.0,
-        "plc_5ae1a0e1": 1.0
+        "plc_5ae1a0e1": 1.0,
+        "plc_5adea0d5": 1.0,
+        "plc_5adea43b": 1.0
+      },
+      "plc_5ae19196": {
+        "plc_644138a3": 1.0,
+        "plc_5adea954": 1.0,
+        "plc_5ade9f22": 1.0,
+        "plc_5ae19a15": 1.0
+      },
+      "plc_64414b54": {
+        "plc_644138a3": 1.0,
+        "plc_5ae18fe3": 1.0,
+        "plc_5ae19a15": 1.0,
+        "plc_5adeae6d": 1.0,
+        "plc_5adea5ee": 1.0,
+        "plc_5adeacba": 1.0
       },
       "plc_5ae19a15": {
         "plc_644138a3": 1.0,
@@ -1171,20 +1185,6 @@
         "plc_5ade9f22": 1.0,
         "plc_5ae19196": 1.0,
         "plc_5ae18fe3": 1.0
-      },
-      "plc_64414b54": {
-        "plc_644138a3": 1.0,
-        "plc_5ae19a15": 1.0,
-        "plc_5adeacba": 1.0,
-        "plc_5adea5ee": 1.0,
-        "plc_5adeae6d": 1.0,
-        "plc_5ae18fe3": 1.0
-      },
-      "plc_5ae19196": {
-        "plc_644138a3": 1.0,
-        "plc_5adea954": 1.0,
-        "plc_5ade9f22": 1.0,
-        "plc_5ae19a15": 1.0
       },
       "plc_5ae4ae85": {
         "plc_64413a56": 1.0,
@@ -1198,36 +1198,36 @@
         "plc_64414d07": 1.0,
         "plc_5adea288": 1.0,
         "plc_5ae4ae85": 1.0,
-        "plc_5adeacba": 1.0,
-        "plc_5adeab07": 1.0
-      },
-      "plc_5adeacba": {
-        "plc_64414b54": 1.0,
-        "plc_5adeae6d": 1.0,
-        "plc_5ae19349": 1.0,
-        "plc_5adea5ee": 1.0,
-        "plc_5ae196af": 1.0,
-        "plc_5adeab07": 1.0
-      },
-      "plc_5adea5ee": {
-        "plc_64414b54": 1.0,
-        "plc_5adeacba": 1.0,
-        "plc_5ae196af": 1.0,
-        "plc_5ae19f2e": 1.0,
-        "plc_5ae18fe3": 1.0
+        "plc_5adeab07": 1.0,
+        "plc_5adeacba": 1.0
       },
       "plc_5ae18fe3": {
         "plc_64414b54": 1.0,
         "plc_5adea5ee": 1.0,
         "plc_5ade9f22": 1.0,
-        "plc_5ae19a15": 1.0,
         "plc_5ae4a96c": 1.0,
-        "plc_5ae19f2e": 1.0
+        "plc_5ae19f2e": 1.0,
+        "plc_5ae19a15": 1.0
+      },
+      "plc_5adea5ee": {
+        "plc_64414b54": 1.0,
+        "plc_5adeacba": 1.0,
+        "plc_5ae19f2e": 1.0,
+        "plc_5ae196af": 1.0,
+        "plc_5ae18fe3": 1.0
+      },
+      "plc_5adeacba": {
+        "plc_64414b54": 1.0,
+        "plc_5adeae6d": 1.0,
+        "plc_5ae19349": 1.0,
+        "plc_5ae196af": 1.0,
+        "plc_5adeab07": 1.0,
+        "plc_5adea5ee": 1.0
       },
       "plc_64414d07": {
-        "plc_5adea288": 1.0,
+        "plc_5adeae6d": 1.0,
         "plc_5ae4ae85": 1.0,
-        "plc_5adeae6d": 1.0
+        "plc_5adea288": 1.0
       },
       "plc_5adea288": {
         "plc_64414d07": 1.0,
@@ -1238,15 +1238,15 @@
       "plc_5adeab07": {
         "plc_5adeae6d": 1.0,
         "plc_5adeacba": 1.0,
+        "plc_5ae19349": 1.0,
         "plc_5adea288": 1.0,
-        "plc_5ae194fc": 1.0,
-        "plc_5ae19349": 1.0
+        "plc_5ae194fc": 1.0
       },
       "plc_5ae19349": {
         "plc_5adeacba": 1.0,
         "plc_5adeab07": 1.0,
-        "plc_5ae194fc": 1.0,
-        "plc_5ae196af": 1.0
+        "plc_5ae196af": 1.0,
+        "plc_5ae194fc": 1.0
       },
       "plc_5ae196af": {
         "plc_5adeacba": 1.0,
@@ -1258,6 +1258,10 @@
         "plc_5adea288": 1.0,
         "plc_5ae19349": 1.0
       },
+      "plc_5ae1a0e1": {
+        "plc_5adea954": 1.0,
+        "plc_5adea43b": 1.0
+      },
       "plc_5adea0d5": {
         "plc_5adea954": 1.0,
         "plc_5adea7a1": 1.0,
@@ -1267,10 +1271,6 @@
         "plc_5adea954": 1.0,
         "plc_5adea7a1": 1.0,
         "plc_5ae1a0e1": 1.0
-      },
-      "plc_5ae1a0e1": {
-        "plc_5adea954": 1.0,
-        "plc_5adea43b": 1.0
       },
       "plc_5adea7a1": {
         "plc_5adea43b": 1.0,
@@ -1285,14 +1285,14 @@
       "plc_5ae19f2e": {
         "plc_5adea5ee": 1.0,
         "plc_5ae18fe3": 1.0,
-        "plc_5ae4ab1f": 1.0,
-        "plc_5ae4a96c": 1.0
+        "plc_5ae4a96c": 1.0,
+        "plc_5ae4ab1f": 1.0
       },
       "plc_5ade9f22": {
         "plc_5adea0d5": 1.0,
+        "plc_5ae19196": 1.0,
         "plc_5ae19a15": 1.0,
         "plc_5ae18e30": 1.0,
-        "plc_5ae19196": 1.0,
         "plc_5ae18fe3": 1.0
       },
       "plc_5ae19862": {
@@ -1415,12 +1415,8 @@
     "edges": 47,
     "adjacency": {
       "plc_644136f0": {
-        "plc_64413f6f": 2.0,
-        "plc_64413a56": 1.287
-      },
-      "plc_64413f6f": {
-        "plc_644136f0": 2.0,
-        "plc_64413a56": 1.292
+        "plc_64413a56": 1.287,
+        "plc_64413f6f": 2.0
       },
       "plc_64413a56": {
         "plc_644136f0": 1.287,
@@ -1429,12 +1425,19 @@
         "plc_5adeae6d": 1.282,
         "plc_5ae4ae85": 1.287
       },
+      "plc_64413f6f": {
+        "plc_644136f0": 2.0,
+        "plc_64413a56": 1.292
+      },
       "plc_644138a3": {
-        "plc_64413a56": 1.149,
-        "plc_64414b54": 1.167,
         "plc_64414122": 1.209,
+        "plc_64414b54": 1.167,
+        "plc_64413a56": 1.149,
         "plc_5ae19196": 1.163,
         "plc_5ae19a15": 1.204
+      },
+      "plc_64414122": {
+        "plc_644138a3": 1.209
       },
       "plc_64414b54": {
         "plc_644138a3": 1.167,
@@ -1444,13 +1447,10 @@
         "plc_5ae18fe3": 1.302,
         "plc_5ae19a15": 2.0
       },
-      "plc_64414122": {
-        "plc_644138a3": 1.209
-      },
       "plc_5adeae6d": {
-        "plc_5ae4ae85": 1.304,
         "plc_64413a56": 1.282,
         "plc_64414b54": 1.304,
+        "plc_5ae4ae85": 1.304,
         "plc_5adeacba": 1.293,
         "plc_5adeab07": 1.304,
         "plc_5adea288": 2.0
@@ -1470,8 +1470,8 @@
       "plc_5ae19349": {
         "plc_5adeacba": 1.172,
         "plc_5adeab07": 1.18,
-        "plc_5ae194fc": 1.261,
-        "plc_5ae196af": 1.219
+        "plc_5ae196af": 1.219,
+        "plc_5ae194fc": 1.261
       },
       "plc_5ae196af": {
         "plc_5adeacba": 2.0,
@@ -1479,9 +1479,9 @@
         "plc_5ae19349": 1.219
       },
       "plc_5adeab07": {
-        "plc_5adeacba": 1.299,
         "plc_5ae19349": 1.18,
         "plc_5adeae6d": 1.304,
+        "plc_5adeacba": 1.299,
         "plc_5adea288": 2.0
       },
       "plc_5adea954": {
@@ -1495,25 +1495,25 @@
         "plc_644138a3": 1.163
       },
       "plc_5adea5ee": {
-        "plc_5adeacba": 1.292,
+        "plc_5ae19f2e": 1.173,
         "plc_5ae196af": 2.0,
         "plc_64414b54": 1.303,
-        "plc_5ae19f2e": 1.173,
-        "plc_5ae18fe3": 1.295
+        "plc_5ae18fe3": 1.295,
+        "plc_5adeacba": 1.292
       },
       "plc_5ae19f2e": {
         "plc_5adea5ee": 1.173,
         "plc_5ae18fe3": 1.172,
-        "plc_5ae4ab1f": 1.096,
-        "plc_5ae4a96c": 1.16
+        "plc_5ae4a96c": 1.16,
+        "plc_5ae4ab1f": 1.096
       },
       "plc_5ae18fe3": {
         "plc_5adea5ee": 1.295,
         "plc_5ade9f22": 1.301,
-        "plc_5ae19a15": 2.0,
         "plc_5ae4a96c": 1.28,
+        "plc_5ae19f2e": 1.172,
         "plc_64414b54": 1.302,
-        "plc_5ae19f2e": 1.172
+        "plc_5ae19a15": 2.0
       },
       "plc_5adea288": {
         "plc_5adeae6d": 2.0,
@@ -1524,17 +1524,17 @@
         "plc_5ade9f22": 2.0
       },
       "plc_5ade9f22": {
-        "plc_5ae19a15": 2.0,
-        "plc_5adea0d5": 2.0,
         "plc_5ae19196": 1.304,
+        "plc_5adea0d5": 2.0,
+        "plc_5ae19a15": 2.0,
         "plc_5ae18fe3": 1.301
       },
       "plc_5ae19a15": {
         "plc_5ade9f22": 2.0,
         "plc_5ae19196": 2.0,
         "plc_5ae18fe3": 2.0,
-        "plc_644138a3": 1.204,
-        "plc_64414b54": 2.0
+        "plc_64414b54": 2.0,
+        "plc_644138a3": 1.204
       },
       "plc_5ae194fc": {
         "plc_5ae19349": 1.261
@@ -1584,10 +1584,10 @@
         "plc_64413c09": 3.614
       },
       "plc_644136f0": {
-        "plc_64413dbc": 3.249,
-        "plc_64413f6f": 4.183,
         "plc_64414122": 3.762,
-        "plc_64413a56": 2.0
+        "plc_64413dbc": 3.249,
+        "plc_64413a56": 2.0,
+        "plc_64413f6f": 4.183
       },
       "plc_64414122": {
         "plc_644136f0": 3.762,
@@ -1604,19 +1604,18 @@
         "plc_5ae4ae85": 3.651
       },
       "plc_5adeae6d": {
-        "plc_5ae4ae85": 2.0,
+        "plc_64414d07": 3.695,
         "plc_64413a56": 2.0,
         "plc_64414b54": 2.0,
-        "plc_64414d07": 3.695,
+        "plc_5ae4ae85": 2.0,
         "plc_5adeacba": 2.0,
         "plc_5adeab07": 2.0,
         "plc_5adea288": 4.227
       },
-      "plc_5ae4ae85": {
-        "plc_5adeae6d": 2.0,
-        "plc_64414d07": 3.651,
-        "plc_64413a56": 2.0,
-        "plc_64413c09": 3.651
+      "plc_64414d07": {
+        "plc_5adeae6d": 3.695,
+        "plc_5adea288": 3.604,
+        "plc_5ae4ae85": 3.651
       },
       "plc_64414b54": {
         "plc_5adeae6d": 2.0,
@@ -1625,10 +1624,11 @@
         "plc_5ae18fe3": 2.0,
         "plc_5ae19a15": 3.807
       },
-      "plc_64414d07": {
-        "plc_5adeae6d": 3.695,
-        "plc_5adea288": 3.604,
-        "plc_5ae4ae85": 3.651
+      "plc_5ae4ae85": {
+        "plc_5adeae6d": 2.0,
+        "plc_64414d07": 3.651,
+        "plc_64413c09": 3.651,
+        "plc_64413a56": 2.0
       },
       "plc_5adeacba": {
         "plc_5ae196af": 3.897,
@@ -1642,9 +1642,9 @@
         "plc_5adea5ee": 3.86
       },
       "plc_5adeab07": {
+        "plc_5adeae6d": 2.0,
         "plc_5ae194fc": 3.444,
         "plc_5adeacba": 2.0,
-        "plc_5adeae6d": 2.0,
         "plc_5adea288": 4.171
       },
       "plc_5ae194fc": {
@@ -1679,39 +1679,39 @@
         "plc_5ae19862": 3.143
       },
       "plc_5adea5ee": {
-        "plc_5adeacba": 2.0,
         "plc_5ae196af": 3.86,
         "plc_64414b54": 2.0,
-        "plc_5ae18fe3": 2.0
+        "plc_5ae18fe3": 2.0,
+        "plc_5adeacba": 2.0
       },
       "plc_5ae18fe3": {
         "plc_5adea5ee": 2.0,
         "plc_5ade9f22": 2.0,
-        "plc_5ae19a15": 3.87,
         "plc_5ae4a96c": 2.0,
-        "plc_64414b54": 2.0
+        "plc_64414b54": 2.0,
+        "plc_5ae19a15": 3.87
       },
       "plc_5adea43b": {
+        "plc_5adea7a1": 3.343,
         "plc_5ae1a0e1": 2.844,
-        "plc_5adea954": 3.673,
-        "plc_5adea7a1": 3.343
+        "plc_5adea954": 3.673
       },
       "plc_5adea288": {
         "plc_64414d07": 3.604,
         "plc_5adeae6d": 4.227,
-        "plc_5ae194fc": 3.401,
-        "plc_5adeab07": 4.171
+        "plc_5adeab07": 4.171,
+        "plc_5ae194fc": 3.401
       },
       "plc_5adea0d5": {
-        "plc_5adea954": 3.826,
         "plc_5adea7a1": 3.469,
+        "plc_5adea954": 3.826,
         "plc_5ade9f22": 3.87
       },
       "plc_5ade9f22": {
-        "plc_5ae19a15": 3.814,
-        "plc_5adea0d5": 3.87,
-        "plc_5ae18e30": 3.428,
         "plc_5ae19196": 2.0,
+        "plc_5adea0d5": 3.87,
+        "plc_5ae19a15": 3.814,
+        "plc_5ae18e30": 3.428,
         "plc_5ae18fe3": 2.0
       },
       "plc_5ae19a15": {
@@ -1839,15 +1839,15 @@
         "plc_5ae19196": 1.16
       },
       "plc_5adeacba": {
-        "plc_5ae4ae85": 1.3
-      },
-      "plc_5ae4ae85": {
-        "plc_64414b54": 1.3,
-        "plc_64413f6f": 2.44
+        "plc_64414b54": 1.3
       },
       "plc_64414b54": {
-        "plc_5adeab07": 1.3,
+        "plc_5ae4ae85": 1.3,
         "plc_5ae19a15": 1.2
+      },
+      "plc_5ae4ae85": {
+        "plc_5adeab07": 1.3,
+        "plc_64413f6f": 2.44
       },
       "plc_5adeab07": {
         "plc_5adea288": 2.0
@@ -1888,10 +1888,18 @@
     "edges": 137,
     "adjacency": {
       "plc_64413dbc": {
-        "plc_644136f0": 0.773,
         "plc_644142d5": 1.577,
+        "plc_644136f0": 0.773,
         "plc_64413f6f": 0.733,
         "plc_64414122": 0.717
+      },
+      "plc_644142d5": {
+        "plc_64413dbc": 1.577,
+        "plc_64413f6f": 1.658,
+        "plc_64414122": 1.495,
+        "plc_644136f0": 1.88,
+        "plc_644138a3": 2.66,
+        "plc_64413a56": 2.174
       },
       "plc_644136f0": {
         "plc_64413dbc": 0.773,
@@ -1902,21 +1910,23 @@
         "plc_644138a3": 0.474,
         "plc_64413c09": 1.366
       },
-      "plc_644142d5": {
-        "plc_64413dbc": 1.577,
-        "plc_64413f6f": 1.658,
-        "plc_64414122": 1.495,
-        "plc_644136f0": 1.88,
-        "plc_644138a3": 2.66,
-        "plc_64413a56": 2.174
-      },
       "plc_64413f6f": {
-        "plc_644142d5": 1.658,
-        "plc_644136f0": 0.355,
-        "plc_64413a56": 0.638,
         "plc_64413c09": 1.366,
+        "plc_644136f0": 0.355,
+        "plc_644142d5": 1.658,
+        "plc_64413a56": 0.638,
         "plc_64413dbc": 0.733,
         "plc_64414122": 0.43
+      },
+      "plc_64413c09": {
+        "plc_64413f6f": 1.366,
+        "plc_5ae4ae85": 1.366,
+        "plc_644136f0": 1.366,
+        "plc_644138a3": 1.366,
+        "plc_64413a56": 1.366,
+        "plc_64414b54": 1.429,
+        "plc_64414d07": 1.661,
+        "plc_5adeae6d": 1.385
       },
       "plc_64413a56": {
         "plc_64413f6f": 0.638,
@@ -1929,19 +1939,9 @@
         "plc_64414b54": 0.742,
         "plc_64414d07": 0.911
       },
-      "plc_64413c09": {
-        "plc_64413f6f": 1.366,
-        "plc_5ae4ae85": 1.366,
-        "plc_644136f0": 1.366,
-        "plc_644138a3": 1.366,
-        "plc_64413a56": 1.366,
-        "plc_64414b54": 1.429,
-        "plc_64414d07": 1.661,
-        "plc_5adeae6d": 1.385
-      },
       "plc_64414122": {
-        "plc_644136f0": 0.429,
         "plc_644138a3": 0.541,
+        "plc_644136f0": 0.429,
         "plc_5adea954": 0.424,
         "plc_64413dbc": 0.717,
         "plc_64413f6f": 0.43,
@@ -1949,25 +1949,47 @@
       },
       "plc_644138a3": {
         "plc_64414122": 0.541,
+        "plc_5ae19196": 0.451,
+        "plc_64414b54": 0.484,
         "plc_5ae19a15": 1.605,
         "plc_64413a56": 0.682,
-        "plc_64414b54": 0.484,
-        "plc_5ae19196": 0.451,
         "plc_644142d5": 2.66,
         "plc_644136f0": 0.474,
         "plc_64413c09": 1.366
       },
       "plc_5adea954": {
         "plc_64414122": 0.424,
-        "plc_5adea0d5": 0.349,
-        "plc_5adea43b": 0.835,
         "plc_5ae19196": 0.335,
         "plc_5ae1a0e1": 1.585,
+        "plc_5adea0d5": 0.349,
+        "plc_5adea43b": 0.835,
         "plc_5adeae6d": 0.347,
         "plc_5adeacba": 0.351,
         "plc_5adeab07": 0.335,
         "plc_5adea7a1": 0.73,
         "plc_5adea5ee": 0.342
+      },
+      "plc_5ae19196": {
+        "plc_644138a3": 0.451,
+        "plc_5adea954": 0.335,
+        "plc_5ade9f22": 0.36,
+        "plc_5ae19a15": 1.214,
+        "plc_5adea288": 0.348,
+        "plc_5adea0d5": 0.355,
+        "plc_5ae19349": 0.446,
+        "plc_5ae18e30": 1.789,
+        "plc_5ae18fe3": 0.351
+      },
+      "plc_64414b54": {
+        "plc_644138a3": 0.484,
+        "plc_5ae18fe3": 0.364,
+        "plc_5ae19a15": 1.321,
+        "plc_5adeae6d": 0.347,
+        "plc_5adea5ee": 0.347,
+        "plc_5adeacba": 0.361,
+        "plc_64413a56": 0.742,
+        "plc_64413c09": 1.429,
+        "plc_64414d07": 0.855
       },
       "plc_5ae19a15": {
         "plc_644138a3": 1.605,
@@ -1980,28 +2002,6 @@
         "plc_5ae194fc": 0.92,
         "plc_5ae196af": 1.148,
         "plc_5ae19f2e": 1.548
-      },
-      "plc_64414b54": {
-        "plc_644138a3": 0.484,
-        "plc_5ae19a15": 1.321,
-        "plc_5adeacba": 0.361,
-        "plc_5adea5ee": 0.347,
-        "plc_5adeae6d": 0.347,
-        "plc_5ae18fe3": 0.364,
-        "plc_64413a56": 0.742,
-        "plc_64413c09": 1.429,
-        "plc_64414d07": 0.855
-      },
-      "plc_5ae19196": {
-        "plc_644138a3": 0.451,
-        "plc_5adea954": 0.335,
-        "plc_5ade9f22": 0.36,
-        "plc_5ae19a15": 1.214,
-        "plc_5adea288": 0.348,
-        "plc_5adea0d5": 0.355,
-        "plc_5ae19349": 0.446,
-        "plc_5ae18e30": 1.789,
-        "plc_5ae18fe3": 0.351
       },
       "plc_5ae4ae85": {
         "plc_64413a56": 0.597,
@@ -2019,27 +2019,29 @@
         "plc_64414d07": 0.862,
         "plc_5adea288": 0.342,
         "plc_5ae4ae85": 0.363,
-        "plc_5adeacba": 0.343,
         "plc_5adeab07": 0.329,
+        "plc_5adeacba": 0.343,
         "plc_64413c09": 1.385,
         "plc_5adea954": 0.347
       },
-      "plc_5adeacba": {
-        "plc_64414b54": 0.361,
-        "plc_5adeae6d": 0.343,
-        "plc_5ae19349": 0.473,
-        "plc_5adea5ee": 0.344,
-        "plc_5ae196af": 0.343,
-        "plc_5adeab07": 0.332,
-        "plc_64414d07": 0.847,
-        "plc_5adea954": 0.351,
-        "plc_5adea7a1": 0.73
+      "plc_5ae18fe3": {
+        "plc_64414b54": 0.364,
+        "plc_5adea5ee": 0.355,
+        "plc_5ade9f22": 0.352,
+        "plc_5ae4a96c": 0.719,
+        "plc_5ae19f2e": 0.432,
+        "plc_5ae19a15": 1.026,
+        "plc_5ae19196": 0.351,
+        "plc_5ae19349": 0.468,
+        "plc_5ae18e30": 1.408,
+        "plc_5ae19862": 0.347,
+        "plc_5ae194fc": 1.022
       },
       "plc_5adea5ee": {
         "plc_64414b54": 0.347,
         "plc_5adeacba": 0.344,
-        "plc_5ae196af": 0.336,
         "plc_5ae19f2e": 0.414,
+        "plc_5ae196af": 0.336,
         "plc_5ae18fe3": 0.355,
         "plc_5adeab07": 0.329,
         "plc_5adea954": 0.342,
@@ -2048,23 +2050,21 @@
         "plc_5adea288": 0.339,
         "plc_5adea0d5": 0.347
       },
-      "plc_5ae18fe3": {
-        "plc_64414b54": 0.364,
-        "plc_5adea5ee": 0.355,
-        "plc_5ade9f22": 0.352,
-        "plc_5ae19a15": 1.026,
-        "plc_5ae4a96c": 0.719,
-        "plc_5ae19f2e": 0.432,
-        "plc_5ae19196": 0.351,
-        "plc_5ae19349": 0.468,
-        "plc_5ae18e30": 1.408,
-        "plc_5ae19862": 0.347,
-        "plc_5ae194fc": 1.022
+      "plc_5adeacba": {
+        "plc_64414b54": 0.361,
+        "plc_5adeae6d": 0.343,
+        "plc_5ae19349": 0.473,
+        "plc_5ae196af": 0.343,
+        "plc_5adeab07": 0.332,
+        "plc_5adea5ee": 0.344,
+        "plc_64414d07": 0.847,
+        "plc_5adea954": 0.351,
+        "plc_5adea7a1": 0.73
       },
       "plc_64414d07": {
-        "plc_5adea288": 0.803,
-        "plc_5ae4ae85": 0.761,
         "plc_5adeae6d": 0.862,
+        "plc_5ae4ae85": 0.761,
+        "plc_5adea288": 0.803,
         "plc_64413a56": 0.911,
         "plc_64413c09": 1.661,
         "plc_64414b54": 0.855,
@@ -2086,9 +2086,9 @@
       "plc_5adeab07": {
         "plc_5adeae6d": 0.329,
         "plc_5adeacba": 0.332,
+        "plc_5ae19349": 0.458,
         "plc_5adea288": 0.335,
         "plc_5ae194fc": 1.259,
-        "plc_5ae19349": 0.458,
         "plc_64414d07": 0.831,
         "plc_5adea954": 0.335,
         "plc_5adea7a1": 0.73,
@@ -2097,8 +2097,8 @@
       "plc_5ae19349": {
         "plc_5adeacba": 0.473,
         "plc_5adeab07": 0.458,
-        "plc_5ae194fc": 1.637,
         "plc_5ae196af": 0.455,
+        "plc_5ae194fc": 1.637,
         "plc_5adea0d5": 0.462,
         "plc_5ade9f22": 0.459,
         "plc_5ae19196": 0.446,
@@ -2128,6 +2128,16 @@
         "plc_5ae19f2e": 1.592,
         "plc_5ae1a0e1": 1.244
       },
+      "plc_5ae1a0e1": {
+        "plc_5adea954": 1.585,
+        "plc_5adea43b": 1.449,
+        "plc_5ae194fc": 1.244,
+        "plc_5ae196af": 1.669,
+        "plc_5ae19f2e": 2.257,
+        "plc_5ae4ab1f": 2.732,
+        "plc_5ae4a96c": 1.949,
+        "plc_5ae4ae85": 1.587
+      },
       "plc_5adea0d5": {
         "plc_5adea954": 0.349,
         "plc_5adea7a1": 0.73,
@@ -2146,16 +2156,6 @@
         "plc_5adea288": 0.887,
         "plc_5adea0d5": 0.864,
         "plc_5ade9f22": 0.841
-      },
-      "plc_5ae1a0e1": {
-        "plc_5adea954": 1.585,
-        "plc_5adea43b": 1.449,
-        "plc_5ae194fc": 1.244,
-        "plc_5ae196af": 1.669,
-        "plc_5ae19f2e": 2.257,
-        "plc_5ae4ab1f": 2.732,
-        "plc_5ae4a96c": 1.949,
-        "plc_5ae4ae85": 1.587
       },
       "plc_5adea7a1": {
         "plc_5adea43b": 1.035,
@@ -2179,8 +2179,8 @@
       "plc_5ae19f2e": {
         "plc_5adea5ee": 0.414,
         "plc_5ae18fe3": 0.432,
-        "plc_5ae4ab1f": 0.448,
         "plc_5ae4a96c": 0.682,
+        "plc_5ae4ab1f": 0.448,
         "plc_5ae19a15": 1.548,
         "plc_5ae194fc": 1.592,
         "plc_5ae196af": 0.428,
@@ -2188,9 +2188,9 @@
       },
       "plc_5ade9f22": {
         "plc_5adea0d5": 0.35,
+        "plc_5ae19196": 0.36,
         "plc_5ae19a15": 1.117,
         "plc_5ae18e30": 1.587,
-        "plc_5ae19196": 0.36,
         "plc_5ae18fe3": 0.352,
         "plc_5adea43b": 0.841,
         "plc_5adea288": 0.359,
@@ -2239,8 +2239,12 @@
     "edges": 53,
     "adjacency": {
       "plc_64413dbc": {
-        "plc_644136f0": 0.666,
-        "plc_644142d5": 0.72
+        "plc_644142d5": 0.72,
+        "plc_644136f0": 0.666
+      },
+      "plc_644142d5": {
+        "plc_64413dbc": 0.72,
+        "plc_64413f6f": 0.728
       },
       "plc_644136f0": {
         "plc_64413dbc": 0.666,
@@ -2248,15 +2252,15 @@
         "plc_64414122": 0.662,
         "plc_64413a56": 0.703
       },
-      "plc_644142d5": {
-        "plc_64413dbc": 0.72,
-        "plc_64413f6f": 0.728
-      },
       "plc_64413f6f": {
-        "plc_644142d5": 0.728,
+        "plc_64413c09": 0.926,
         "plc_644136f0": 0.675,
-        "plc_64413a56": 0.782,
-        "plc_64413c09": 0.926
+        "plc_644142d5": 0.728,
+        "plc_64413a56": 0.782
+      },
+      "plc_64413c09": {
+        "plc_64413f6f": 0.926,
+        "plc_5ae4ae85": 0.865
       },
       "plc_64413a56": {
         "plc_64413f6f": 0.782,
@@ -2264,20 +2268,16 @@
         "plc_5ae4ae85": 0.721,
         "plc_5adeae6d": 0.792
       },
-      "plc_64413c09": {
-        "plc_64413f6f": 0.926,
-        "plc_5ae4ae85": 0.865
-      },
       "plc_64414122": {
         "plc_644136f0": 0.662,
         "plc_5adea954": 0.728
       },
       "plc_5adea954": {
         "plc_64414122": 0.728,
-        "plc_5adea0d5": 0.699,
-        "plc_5adea43b": 0.712,
         "plc_5ae19196": 0.789,
-        "plc_5ae1a0e1": 0.668
+        "plc_5ae1a0e1": 0.668,
+        "plc_5adea0d5": 0.699,
+        "plc_5adea43b": 0.712
       },
       "plc_5ae4ae85": {
         "plc_64413a56": 0.721,
@@ -2291,15 +2291,23 @@
         "plc_64414d07": 0.699,
         "plc_5adea288": 0.629,
         "plc_5ae4ae85": 0.703,
-        "plc_5adeacba": 0.818,
-        "plc_5adeab07": 0.708
+        "plc_5adeab07": 0.708,
+        "plc_5adeacba": 0.818
       },
       "plc_64414b54": {
+        "plc_5ae18fe3": 0.731,
         "plc_5ae19a15": 0.758,
-        "plc_5adeacba": 0.863,
-        "plc_5adea5ee": 0.74,
         "plc_5adeae6d": 0.819,
-        "plc_5ae18fe3": 0.731
+        "plc_5adea5ee": 0.74,
+        "plc_5adeacba": 0.863
+      },
+      "plc_5ae18fe3": {
+        "plc_64414b54": 0.731,
+        "plc_5adea5ee": 0.607,
+        "plc_5ade9f22": 0.633,
+        "plc_5ae4a96c": 0.743,
+        "plc_5ae19f2e": 0.905,
+        "plc_5ae19a15": 0.625
       },
       "plc_5ae19a15": {
         "plc_64414b54": 0.758,
@@ -2307,32 +2315,24 @@
         "plc_5ae19196": 0.751,
         "plc_5ae18fe3": 0.625
       },
-      "plc_5adeacba": {
-        "plc_64414b54": 0.863,
-        "plc_5adeae6d": 0.818,
-        "plc_5adea5ee": 0.739,
-        "plc_5ae196af": 0.688,
-        "plc_5adeab07": 0.752
-      },
       "plc_5adea5ee": {
         "plc_64414b54": 0.74,
         "plc_5adeacba": 0.739,
-        "plc_5ae196af": 0.566,
         "plc_5ae19f2e": 0.915,
+        "plc_5ae196af": 0.566,
         "plc_5ae18fe3": 0.607
       },
-      "plc_5ae18fe3": {
-        "plc_64414b54": 0.731,
-        "plc_5adea5ee": 0.607,
-        "plc_5ade9f22": 0.633,
-        "plc_5ae19a15": 0.625,
-        "plc_5ae4a96c": 0.743,
-        "plc_5ae19f2e": 0.905
+      "plc_5adeacba": {
+        "plc_64414b54": 0.863,
+        "plc_5adeae6d": 0.818,
+        "plc_5ae196af": 0.688,
+        "plc_5adeab07": 0.752,
+        "plc_5adea5ee": 0.739
       },
       "plc_64414d07": {
-        "plc_5adea288": 0.554,
+        "plc_5adeae6d": 0.699,
         "plc_5ae4ae85": 0.628,
-        "plc_5adeae6d": 0.699
+        "plc_5adea288": 0.554
       },
       "plc_5adea288": {
         "plc_64414d07": 0.554,
@@ -2354,6 +2354,15 @@
         "plc_5adeab07": 0.615,
         "plc_5adea288": 0.536
       },
+      "plc_5ae19196": {
+        "plc_5adea954": 0.789,
+        "plc_5ade9f22": 0.759,
+        "plc_5ae19a15": 0.751
+      },
+      "plc_5ae1a0e1": {
+        "plc_5adea954": 0.668,
+        "plc_5adea43b": 0.653
+      },
       "plc_5adea0d5": {
         "plc_5adea954": 0.699,
         "plc_5adea7a1": 0.626,
@@ -2363,15 +2372,6 @@
         "plc_5adea954": 0.712,
         "plc_5adea7a1": 0.638,
         "plc_5ae1a0e1": 0.653
-      },
-      "plc_5ae19196": {
-        "plc_5adea954": 0.789,
-        "plc_5ade9f22": 0.759,
-        "plc_5ae19a15": 0.751
-      },
-      "plc_5ae1a0e1": {
-        "plc_5adea954": 0.668,
-        "plc_5adea43b": 0.653
       },
       "plc_5adea7a1": {
         "plc_5adea43b": 0.638,
@@ -2390,9 +2390,9 @@
       },
       "plc_5ade9f22": {
         "plc_5adea0d5": 0.67,
+        "plc_5ae19196": 0.759,
         "plc_5ae19a15": 0.659,
         "plc_5ae18e30": 0.641,
-        "plc_5ae19196": 0.759,
         "plc_5ae18fe3": 0.633
       },
       "plc_5ae19862": {

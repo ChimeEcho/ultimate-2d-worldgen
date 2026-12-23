@@ -1686,8 +1686,8 @@
     "loops": null,
     "regions": null,
     "base_counts": {
-      "wall": 4333,
-      "floor": 3511,
+      "wall": 4334,
+      "floor": 3510,
       "courtyard": 780,
       "platform": 240,
       "rubble": 352

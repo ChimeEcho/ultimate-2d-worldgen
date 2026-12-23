@@ -7,7 +7,7 @@
       128,
       128
     ],
-    "places": 287,
+    "places": 283,
     "fields": [
       "age",
       "allocation_pressure",
@@ -60,29 +60,29 @@
       "wind"
     ],
     "topologies": {
-      "circulation.public": 244,
-      "circulation.service": 231,
-      "ecology.routes": 372,
+      "circulation.public": 226,
+      "circulation.service": 236,
+      "ecology.routes": 367,
       "infrastructure.power": 7,
-      "institutions.jurisdiction": 360,
-      "logistics.supply": 264,
-      "perception.acoustic": 403,
-      "physical.adjacency": 403,
+      "institutions.jurisdiction": 355,
+      "logistics.supply": 252,
+      "perception.acoustic": 400,
+      "physical.adjacency": 400,
       "society.alliance": 70,
-      "society.guard_patrol": 209,
+      "society.guard_patrol": 202,
       "society.influence": 31,
       "society.recognition": 374,
       "society.rivalry": 30,
-      "society.rumor": 1117,
+      "society.rumor": 1139,
       "traversal.climb": 0,
-      "traversal.crawl": 403,
-      "traversal.fly": 403,
+      "traversal.crawl": 400,
+      "traversal.fly": 400,
       "traversal.swim": 0,
-      "traversal.walk": 403
+      "traversal.walk": 400
     },
     "entities": 301,
     "factions": 8,
-    "events": 316,
+    "events": 319,
     "findings": 0
   },
   "recipe": {
@@ -756,8 +756,8 @@
       ],
       "min": 0.0,
       "max": 0.8368,
-      "mean": 0.43,
-      "hash": "0318abb12be5",
+      "mean": 0.4292,
+      "hash": "fd8e57247b04",
       "units": "normalised",
       "range": [
         0.0,
@@ -770,9 +770,9 @@
         128
       ],
       "min": 0.0,
-      "max": 0.862,
-      "mean": 0.3686,
-      "hash": "fe1ae7455976",
+      "max": 0.873,
+      "mean": 0.3671,
+      "hash": "961a1c19ea41",
       "units": "normalised",
       "range": [
         0.0,
@@ -785,9 +785,9 @@
         128
       ],
       "min": 0.0,
-      "max": 0.8956,
-      "mean": 0.2147,
-      "hash": "60fb3cf67715",
+      "max": 0.906,
+      "mean": 0.211,
+      "hash": "b758d8567290",
       "units": "normalised",
       "range": [
         0.0,
@@ -811,8 +811,8 @@
       ],
       "min": 0.0,
       "max": 0.5733,
-      "mean": 0.0393,
-      "hash": "5364d4076ae5",
+      "mean": 0.0357,
+      "hash": "403344551a17",
       "units": "normalised",
       "range": [
         0.0,
@@ -825,9 +825,9 @@
         128
       ],
       "min": 0.0,
-      "max": 1.0,
-      "mean": 0.5733,
-      "hash": "5fd19134c265",
+      "max": 0.999,
+      "mean": 0.5776,
+      "hash": "f2f1db68cf1f",
       "units": "normalised",
       "range": [
         0.0,
@@ -841,8 +841,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.5149,
-      "hash": "5d0e7b071730",
+      "mean": 0.5095,
+      "hash": "756cc56aabbb",
       "units": "normalised",
       "range": [
         0.0,
@@ -866,8 +866,8 @@
       ],
       "min": 0.1,
       "max": 1.0,
-      "mean": 0.7619,
-      "hash": "9afc82331d25",
+      "mean": 0.7616,
+      "hash": "c3dfd08f220b",
       "units": "normalised",
       "range": [
         0.0,
@@ -881,8 +881,8 @@
       ],
       "min": 0.0,
       "max": 0.5733,
-      "mean": 0.2997,
-      "hash": "92f547b01010",
+      "mean": 0.2946,
+      "hash": "83793bbe696f",
       "units": "normalised",
       "range": [
         0.0,
@@ -941,8 +941,8 @@
       ],
       "min": 0.0,
       "max": 0.5733,
-      "mean": 0.2903,
-      "hash": "450aee261dd1",
+      "mean": 0.2853,
+      "hash": "b37e06fd8f8b",
       "units": "normalised",
       "range": [
         0.0,
@@ -956,8 +956,8 @@
       ],
       "min": 0.0,
       "max": 0.9193,
-      "mean": 0.4563,
-      "hash": "841f79014872",
+      "mean": 0.4555,
+      "hash": "08e2d07e8c71",
       "units": "normalised",
       "range": [
         0.0,
@@ -970,9 +970,9 @@
         128
       ],
       "min": 0.0,
-      "max": 0.915,
-      "mean": 0.2141,
-      "hash": "4f65023c0fd1",
+      "max": 0.903,
+      "mean": 0.201,
+      "hash": "b07ce9371035",
       "units": "normalised",
       "range": [
         0.0,
@@ -986,8 +986,8 @@
       ],
       "min": 0.25,
       "max": 0.75,
-      "mean": 0.4267,
-      "hash": "b89de65e4a29",
+      "mean": 0.4266,
+      "hash": "5ec70e7dfe47",
       "units": "era index normalised",
       "range": [
         0.0,
@@ -1046,8 +1046,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.0883,
-      "hash": "d23b92979940",
+      "mean": 0.0719,
+      "hash": "2d0434027817",
       "units": "normalised",
       "range": [
         0.0,
@@ -1061,8 +1061,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.4388,
-      "hash": "f3d53110a5ae",
+      "mean": 0.4407,
+      "hash": "74f14d75c925",
       "units": "normalised",
       "range": [
         0.0,
@@ -1076,8 +1076,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.4388,
-      "hash": "f3d53110a5ae",
+      "mean": 0.4407,
+      "hash": "74f14d75c925",
       "units": "normalised",
       "range": [
         0.0,
@@ -1090,9 +1090,9 @@
         128
       ],
       "min": 0.0,
-      "max": 0.8561,
-      "mean": 0.3917,
-      "hash": "3ea3fb29e477",
+      "max": 0.859,
+      "mean": 0.3927,
+      "hash": "bfb23a2c2971",
       "units": "normalised",
       "range": [
         0.0,
@@ -1105,9 +1105,9 @@
         128
       ],
       "min": 0.0,
-      "max": 0.8881,
-      "mean": 0.267,
-      "hash": "a46b6187ef75",
+      "max": 0.8857,
+      "mean": 0.2677,
+      "hash": "f26288ef77f8",
       "units": "normalised",
       "range": [
         0.0,
@@ -1121,8 +1121,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.4248,
-      "hash": "f7b14560d1d7",
+      "mean": 0.4263,
+      "hash": "08d8ccbd844e",
       "units": "normalised",
       "range": [
         0.0,
@@ -1135,9 +1135,9 @@
         128
       ],
       "min": 0.0,
-      "max": 0.9602,
-      "mean": 0.4017,
-      "hash": "7f1b1f3530b7",
+      "max": 0.947,
+      "mean": 0.4,
+      "hash": "825947b25fbf",
       "units": "normalised",
       "range": [
         0.0,
@@ -1151,8 +1151,8 @@
       ],
       "min": 0.0,
       "max": 0.9,
-      "mean": 0.2381,
-      "hash": "f83b270294ac",
+      "mean": 0.2384,
+      "hash": "f9d05b15ee69",
       "units": "relative",
       "range": [
         0,
@@ -1181,8 +1181,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.1213,
-      "hash": "328696d92f88",
+      "mean": 0.1198,
+      "hash": "fd3cd5e877cd",
       "units": "normalised",
       "range": [
         0.0,
@@ -1195,9 +1195,9 @@
         128
       ],
       "min": 0.0,
-      "max": 0.7005,
-      "mean": 0.3311,
-      "hash": "64b6ae5cd3e7",
+      "max": 0.7061,
+      "mean": 0.3326,
+      "hash": "c88193d3116a",
       "units": "normalised",
       "range": [
         0.0,
@@ -1211,8 +1211,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.535,
-      "hash": "6a88b2003f01",
+      "mean": 0.5205,
+      "hash": "d6965e8ded77",
       "units": "normalised",
       "range": [
         0.0,
@@ -1236,8 +1236,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.0654,
-      "hash": "fa948c4ae9b0",
+      "mean": 0.0426,
+      "hash": "918d1a9cbc19",
       "units": "normalised",
       "range": [
         0.0,
@@ -1251,8 +1251,8 @@
       ],
       "min": 0.5,
       "max": 1.0,
-      "mean": 0.762,
-      "hash": "5f1ed843df6b",
+      "mean": 0.7618,
+      "hash": "885f36b26731",
       "units": "normalised",
       "range": [
         0.0,
@@ -1264,10 +1264,10 @@
         128,
         128
       ],
-      "min": 0.0407,
+      "min": 0.0377,
       "max": 0.9733,
-      "mean": 0.3155,
-      "hash": "46b46f7c3341",
+      "mean": 0.3242,
+      "hash": "35d3e2a2802a",
       "units": "normalised",
       "range": [
         0.0,
@@ -1281,8 +1281,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.6527,
-      "hash": "c5d835d2e2ab",
+      "mean": 0.6525,
+      "hash": "469f2f1c18f4",
       "units": "normalised",
       "range": [
         0.0,
@@ -1296,8 +1296,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.3599,
-      "hash": "e6909642aad5",
+      "mean": 0.3543,
+      "hash": "bde096ac63cd",
       "units": "normalised",
       "range": [
         0.0,
@@ -1310,9 +1310,9 @@
         128
       ],
       "min": 0.0,
-      "max": 0.7919,
-      "mean": 0.2187,
-      "hash": "a842f7779f69",
+      "max": 0.7701,
+      "mean": 0.2129,
+      "hash": "959dea8041da",
       "units": "normalised",
       "range": [
         0.0,
@@ -1326,8 +1326,8 @@
       ],
       "min": 0.1,
       "max": 1.0,
-      "mean": 0.7619,
-      "hash": "9afc82331d25",
+      "mean": 0.7616,
+      "hash": "c3dfd08f220b",
       "units": "relative",
       "range": [
         0,
@@ -1341,8 +1341,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.0403,
-      "hash": "c8dc737d468a",
+      "mean": 0.0283,
+      "hash": "aabb1bf5ba3f",
       "units": "normalised",
       "range": [
         0.0,
@@ -1356,8 +1356,8 @@
       ],
       "min": 0.0,
       "max": 1.0,
-      "mean": 0.0641,
-      "hash": "d1c15a0ff8ef",
+      "mean": 0.0445,
+      "hash": "126123e061fc",
       "units": "relative",
       "range": [
         0,
@@ -1410,9 +1410,9 @@
         128
       ],
       "min": 0.0,
-      "max": 0.9189,
-      "mean": 0.4479,
-      "hash": "b7654627247b",
+      "max": 0.921,
+      "mean": 0.4504,
+      "hash": "1b61c188839d",
       "units": "normalised",
       "range": [
         0.0,
@@ -1425,9 +1425,9 @@
         128
       ],
       "min": 0.4,
-      "max": 0.9084,
-      "mean": 0.627,
-      "hash": "d2e1006df44c",
+      "max": 0.9038,
+      "mean": 0.6344,
+      "hash": "6960efd48ccb",
       "units": "normalised",
       "range": [
         0.0,
@@ -1440,9 +1440,9 @@
         128
       ],
       "min": 0.0,
-      "max": 0.7098,
-      "mean": 0.2944,
-      "hash": "d874fcb63485",
+      "max": 0.7148,
+      "mean": 0.2923,
+      "hash": "9a6d78d66cb2",
       "units": "normalised",
       "range": [
         0.0,
@@ -1467,18 +1467,18 @@
   },
   "topologies": {
     "circulation.public": {
-      "nodes": 194,
-      "edges": 244,
+      "nodes": 186,
+      "edges": 226,
       "directed": false
     },
     "circulation.service": {
-      "nodes": 238,
-      "edges": 231,
+      "nodes": 236,
+      "edges": 236,
       "directed": false
     },
     "ecology.routes": {
-      "nodes": 274,
-      "edges": 372,
+      "nodes": 270,
+      "edges": 367,
       "directed": false
     },
     "infrastructure.power": {
@@ -1487,23 +1487,23 @@
       "directed": true
     },
     "institutions.jurisdiction": {
-      "nodes": 287,
-      "edges": 360,
+      "nodes": 283,
+      "edges": 355,
       "directed": false
     },
     "logistics.supply": {
-      "nodes": 161,
-      "edges": 264,
+      "nodes": 155,
+      "edges": 252,
       "directed": true
     },
     "perception.acoustic": {
-      "nodes": 287,
-      "edges": 403,
+      "nodes": 283,
+      "edges": 400,
       "directed": false
     },
     "physical.adjacency": {
-      "nodes": 287,
-      "edges": 403,
+      "nodes": 283,
+      "edges": 400,
       "directed": false
     },
     "society.alliance": {
@@ -1512,8 +1512,8 @@
       "directed": false
     },
     "society.guard_patrol": {
-      "nodes": 81,
-      "edges": 209,
+      "nodes": 71,
+      "edges": 202,
       "directed": true
     },
     "society.influence": {
@@ -1532,8 +1532,8 @@
       "directed": false
     },
     "society.rumor": {
-      "nodes": 262,
-      "edges": 1117,
+      "nodes": 263,
+      "edges": 1139,
       "directed": false
     },
     "traversal.climb": {
@@ -1542,13 +1542,13 @@
       "directed": false
     },
     "traversal.crawl": {
-      "nodes": 287,
-      "edges": 403,
+      "nodes": 283,
+      "edges": 400,
       "directed": false
     },
     "traversal.fly": {
-      "nodes": 287,
-      "edges": 403,
+      "nodes": 283,
+      "edges": 400,
       "directed": false
     },
     "traversal.swim": {
@@ -1557,11 +1557,11 @@
       "directed": false
     },
     "traversal.walk": {
-      "nodes": 287,
-      "edges": 403,
+      "nodes": 283,
+      "edges": 400,
       "directed": false
     }
   },
-  "places": 287,
+  "places": 283,
   "warnings": []
 }

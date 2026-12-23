@@ -10,8 +10,8 @@
   "theme": "atlas",
   "background": "wall",
   "base_counts": {
-    "wall": 4333,
-    "floor": 3511,
+    "wall": 4334,
+    "floor": 3510,
     "courtyard": 780,
     "platform": 240,
     "rubble": 352
@@ -8095,7 +8095,7 @@
       1,
       1,
       1,
-      1,
+      0,
       2,
       2,
       0,

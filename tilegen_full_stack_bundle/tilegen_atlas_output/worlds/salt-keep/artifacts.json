@@ -1823,15 +1823,11 @@
     "quarantine_cordon": [
       [
         "plc_5adeae6d",
+        "plc_64414d07"
+      ],
+      [
+        "plc_5adeae6d",
         "plc_5adea288"
-      ],
-      [
-        "plc_5adeae6d",
-        "plc_5ae4ae85"
-      ],
-      [
-        "plc_5adeae6d",
-        "plc_5adeacba"
       ],
       [
         "plc_5adeae6d",
@@ -1843,15 +1839,19 @@
       ],
       [
         "plc_5adeae6d",
+        "plc_5ae4ae85"
+      ],
+      [
+        "plc_5adeae6d",
         "plc_5adeab07"
       ],
       [
         "plc_5adeae6d",
-        "plc_64414d07"
+        "plc_5adeacba"
       ],
       [
         "plc_5ae196af",
-        "plc_5adeacba"
+        "plc_5ae19349"
       ],
       [
         "plc_5ae196af",
@@ -1859,7 +1859,7 @@
       ],
       [
         "plc_5ae196af",
-        "plc_5ae19349"
+        "plc_5adeacba"
       ]
     ],
     "disease": "salt fever",
@@ -5161,7 +5161,7 @@
         "min": 0.0,
         "max": 1.0,
         "mean": 0.1369,
-        "hash": "c68a9b703b38"
+        "hash": "50a2a8830f65"
       },
       "age": {
         "shape": [
